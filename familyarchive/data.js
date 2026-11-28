@@ -37,7 +37,7 @@ const archiveData = [
       places: ["south porcupine"],
       activities: ["school"]
     }
-  }
+  },
   {
     id: 4,
     title: "First Day of Grade 3",
@@ -50,7 +50,7 @@ const archiveData = [
       places: ["south porcupine"],
       activities: ["school"]
     }
-  }
+  },
   {
     id: 5,
     title: "First Day of Grade 3",
@@ -63,7 +63,7 @@ const archiveData = [
       places: ["south porcupine"],
       activities: ["school"]
     }
-  }
+  },
   {
     id: 6,
     title: "First Day of Grade 3",
@@ -76,7 +76,7 @@ const archiveData = [
       places: ["south porcupine"],
       activities: ["school"]
     }
-  }
+  },
   {
     id: 7,
     title: "First Day of Grade 3",
