@@ -237,3 +237,36 @@ main {
 .download-btn:hover {
   opacity: 0.85;
 }
+
+/* Subtle Homepage Tag Browser */
+.tag-browser {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  margin-bottom: 1.75rem;
+  padding: 0.9rem 1.1rem;
+  background-color: var(--surface-white);
+  border: 1px solid var(--border-warm);
+  border-radius: 4px;
+}
+
+.tag-group {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.tag-group-label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+  min-width: 5.5rem;
+}
+
+.tag-pill.active {
+  background-color: var(--text-dark);
+  color: var(--surface-white);
+  border-color: var(--text-dark);
+}
