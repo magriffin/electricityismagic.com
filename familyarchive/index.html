@@ -1,5 +1,50 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Family Photo Archive</title>
+  <link rel="stylesheet" href="style.css">
+</head>
 <body>
-Hi,
+
+  <!-- Top Navigation -->
+  <header>
+    <h1 id="home-btn">The Family Archive</h1>
+    <div id="active-filter-bar" class="hidden">
+      <span>Viewing tag: <strong id="current-tag-label"></strong></span>
+      <button id="clear-filter-btn">Back to All Photos</button>
+    </div>
+  </header>
+
+  <!-- Main Thumbnail Grid -->
+  <main>
+    <div id="gallery-grid" class="grid-container"></div>
+  </main>
+
+  <!-- Fullscreen Lightbox / Carousel View -->
+  <div id="viewer-overlay" class="hidden">
+    <button id="close-viewer" title="Close (Esc)">&times;</button>
+    
+    <div class="viewer-stage">
+      <!-- Invisible click zones + visible arrows -->
+      <div id="nav-left" class="nav-zone left"><span>&#10094;</span></div>
+      <img id="viewer-image" src="" alt="Archive scan">
+      <div id="nav-right" class="nav-zone right"><span>&#10095;</span></div>
+    </div>
+
+    <div class="viewer-meta">
+      <div class="meta-info">
+        <h2 id="viewer-title"></h2>
+        <div id="viewer-tags" class="tag-list"></div>
+      </div>
+      <a id="download-link" href="#" download class="download-btn">
+        Download Uncompressed Original
+      </a>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
 </body>
 </html>
