@@ -1,0 +1,239 @@
+:root {
+  --bg-cream: #FAF8F5;
+  --surface-white: #FFFFFF;
+  --border-warm: #E6E2DA;
+  --text-dark: #2C2A29;
+  --text-muted: #6E6A66;
+  --accent-tag: #EFECE6;
+  --accent-tag-hover: #E2DDD3;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-cream);
+  color: var(--text-dark);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+}
+
+/* Header */
+header {
+  background-color: var(--surface-white);
+  border-bottom: 1px solid var(--border-warm);
+  padding: 1.25rem 2.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+header h1 {
+  font-size: 1.25rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+}
+
+header h1:hover {
+  opacity: 0.7;
+}
+
+#active-filter-bar {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 0.9rem;
+}
+
+#clear-filter-btn {
+  background: var(--accent-tag);
+  border: 1px solid var(--border-warm);
+  padding: 0.4rem 0.8rem;
+  border-radius: 4px;
+  cursor: pointer;
+  color: var(--text-dark);
+}
+
+/* Responsive Thumbnail Grid (~5 across on standard desktop) */
+main {
+  padding: 2rem 2.5rem;
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1.5rem;
+}
+
+.thumb-card {
+  background: var(--surface-white);
+  padding: 0.6rem;
+  border: 1px solid var(--border-warm);
+  border-radius: 3px;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.thumb-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.thumb-card img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+  background-color: var(--accent-tag);
+}
+
+.thumb-caption {
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  display: flex;
+  justify-content: space-between;
+}
+
+/* Lightbox / Carousel Overlay */
+.hidden {
+  display: none !important;
+}
+
+#viewer-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(250, 248, 245, 0.98);
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1.5rem 2.5rem;
+}
+
+#close-viewer {
+  position: absolute;
+  top: 1rem;
+  right: 1.5rem;
+  background: none;
+  border: none;
+  font-size: 2rem;
+  color: var(--text-dark);
+  cursor: pointer;
+  z-index: 110;
+}
+
+.viewer-stage {
+  position: relative;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  margin: 1rem 0;
+}
+
+#viewer-image {
+  max-height: 76vh;
+  max-width: 85vw;
+  object-fit: contain;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+  background: var(--surface-white);
+  padding: 0.5rem;
+  border: 1px solid var(--border-warm);
+}
+
+/* Left / Right Click Navigation Zones */
+.nav-zone {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 30%;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  user-select: none;
+  font-size: 2rem;
+  color: var(--text-muted);
+  opacity: 0.4;
+  transition: opacity 0.2s;
+}
+
+.nav-zone:hover {
+  opacity: 1;
+}
+
+.nav-zone.left {
+  left: 0;
+  justify-content: flex-start;
+  padding-left: 1rem;
+}
+
+.nav-zone.right {
+  right: 0;
+  justify-content: flex-end;
+  padding-right: 1rem;
+}
+
+/* Bottom Meta & Tags Bar */
+.viewer-meta {
+  background: var(--surface-white);
+  border: 1px solid var(--border-warm);
+  padding: 1rem 1.5rem;
+  border-radius: 4px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+#viewer-title {
+  font-size: 1rem;
+  font-weight: 500;
+  margin-bottom: 0.4rem;
+}
+
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.tag-pill {
+  background: var(--accent-tag);
+  border: 1px solid var(--border-warm);
+  padding: 0.25rem 0.65rem;
+  border-radius: 99px;
+  font-size: 0.8rem;
+  cursor: pointer;
+  text-transform: capitalize;
+  transition: background 0.15s;
+}
+
+.tag-pill:hover {
+  background: var(--accent-tag-hover);
+}
+
+.download-btn {
+  background: var(--text-dark);
+  color: var(--surface-white);
+  text-decoration: none;
+  padding: 0.6rem 1.1rem;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  white-space: nowrap;
+}
+
+.download-btn:hover {
+  opacity: 0.85;
+}
