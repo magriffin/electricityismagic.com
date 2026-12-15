@@ -66,8 +66,8 @@ const archiveData = [
   },
   {
     id: 6,
-    title: "Clowns",
-    date: "1963",
+    title: "Royalty",
+    date: "1964",
     thumb: "images/thumbs/wattScan-110207-0006.jpg",
     web: "images/web/wattScan-110207-0006.jpg",
     full: "images/web/wattScan-110207-0006.jpg",
@@ -79,7 +79,7 @@ const archiveData = [
   },
   {
     id: 7,
-    title: "Clowns",
+    title: "Sunday Best",
     date: "1963",
     thumb: "images/thumbs/wattScan-110207-0007.jpg",
     web: "images/web/wattScan-110207-0007.jpg",
@@ -87,13 +87,13 @@ const archiveData = [
     tags: { 
       people: ["susan", "alan"],
       places: ["south porcupine"],
-      activities: ["halloween"]
+      activities: ["portrait"]
     }
   },
   {
     id: 8,
-    title: "Clowns",
-    date: "1963",
+    title: "A Witch and a Devil",
+    date: "1964",
     thumb: "images/thumbs/wattScan-110207-0008.jpg",
     web: "images/web/wattScan-110207-0008.jpg",
     full: "images/web/wattScan-110207-0008.jpg",
@@ -105,80 +105,80 @@ const archiveData = [
   },
   {
     id: 9,
-    title: "Clowns",
-    date: "1963",
+    title: "Trimming the Tree",
+    date: "1964",
     thumb: "images/thumbs/wattScan-110207-0009.jpg",
     web: "images/web/wattScan-110207-0009.jpg",
     full: "images/web/wattScan-110207-0009.jpg",
     tags: { 
       people: ["susan", "alan"],
       places: ["south porcupine"],
-      activities: ["halloween"]
+      activities: ["christmas"]
     }
   },
   {
     id: 10,
-    title: "Clowns",
-    date: "1963",
+    title: "Windy Day",
+    date: "1958",
     thumb: "images/thumbs/wattScan-110207-0010.jpg",
     web: "images/web/wattScan-110207-0010.jpg",
     full: "images/web/wattScan-110207-0010.jpg",
     tags: { 
-      people: ["susan", "alan"],
+      people: ["susan", "ian"],
       places: ["south porcupine"],
-      activities: ["halloween"]
+      activities: [""]
     }
   },
   {
     id: 11,
-    title: "Clowns",
-    date: "1963",
+    title: "Jumper",
+    date: "1961",
     thumb: "images/thumbs/wattScan-110207-0011.jpg",
     web: "images/web/wattScan-110207-0011.jpg",
     full: "images/web/wattScan-110207-0011.jpg",
     tags: { 
       people: ["susan", "alan"],
       places: ["south porcupine"],
-      activities: ["halloween"]
+      activities: [""]
     }
   },
   {
     id: 12,
-    title: "Clowns",
-    date: "1963",
+    title: "Big Sister",
+    date: "1961",
     thumb: "images/thumbs/wattScan-110207-0012.jpg",
     web: "images/web/wattScan-110207-0012.jpg",
     full: "images/web/wattScan-110207-0012.jpg",
     tags: { 
       people: ["susan", "alan"],
       places: ["south porcupine"],
-      activities: ["halloween"]
+      activities: [""]
     }
   },
   {
     id: 13,
-    title: "Clowns",
-    date: "1963",
+    title: "Cousins in Kirkland Lake",
+    date: "1971",
     thumb: "images/thumbs/wattScan-110207-0013.jpg",
     web: "images/web/wattScan-110207-0013.jpg",
     full: "images/web/wattScan-110207-0013.jpg",
     tags: { 
-      people: ["susan", "alan"],
-      places: ["south porcupine"],
-      activities: ["halloween"]
+      people: ["susan", "alan", "ken", "rob"],
+      places: ["kirkland lake"],
+      activities: [""]
     }
   },
   {
     id: 14,
-    title: "Clowns",
-    date: "1963",
+    title: "On the Beach",
+    date: "1964",
     thumb: "images/thumbs/wattScan-110207-0014.jpg",
     web: "images/web/wattScan-110207-0014.jpg",
     full: "images/web/wattScan-110207-0014.jpg",
     tags: { 
       people: ["susan", "alan"],
       places: ["south porcupine"],
-      activities: ["halloween"]
+      activities: ["summer"]
     }
   },
   {
