@@ -14,54 +14,54 @@ const archiveData = [
   },
   {
     id: 2,
-    title: "Clowns",
-    date: "1963",
+    title: "Portrait of Irene",
+    date: "1964",
     thumb: "images/thumbs/wattScan-110207-0002.jpg",
     web: "images/web/wattScan-110207-0002.jpg",
     full: "images/web/wattScan-110207-0002.jpg",
     tags: { 
-      people: ["susan", "alan"],
+      people: ["irene"],
       places: ["south porcupine"],
-      activities: ["halloween"]
+      activities: ["portrait"]
     }
   },
   {
     id: 3,
-    title: "Clowns",
-    date: "1963",
+    title: "In the Garden",
+    date: "1959",
     thumb: "images/thumbs/wattScan-110207-0003.jpg",
     web: "images/web/wattScan-110207-0003.jpg",
     full: "images/web/wattScan-110207-0003.jpg",
     tags: { 
-      people: ["susan", "alan"],
+      people: ["susan", "alan", "irene", "nanny"],
       places: ["south porcupine"],
-      activities: ["halloween"]
+      activities: [""]
     }
   },
   {
     id: 4,
-    title: "Clowns",
-    date: "1963",
+    title: "Mini-Golf",
+    date: "1966",
     thumb: "images/thumbs/wattScan-110207-0004.jpg",
     web: "images/web/wattScan-110207-0004.jpg",
     full: "images/web/wattScan-110207-0004.jpg",
     tags: { 
       people: ["susan", "alan"],
       places: ["south porcupine"],
-      activities: ["halloween"]
+      activities: ["minigolf"]
     }
   },
   {
     id: 5,
-    title: "Clowns",
-    date: "1963",
+    title: "Bikeriding",
+    date: "1965",
     thumb: "images/thumbs/wattScan-110207-0005.jpg",
     web: "images/web/wattScan-110207-0005.jpg",
     full: "images/web/wattScan-110207-0005.jpg",
     tags: { 
       people: ["susan", "alan"],
       places: ["south porcupine"],
-      activities: ["halloween"]
+      activities: ["biking"]
     }
   },
   {
