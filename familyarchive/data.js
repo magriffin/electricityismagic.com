@@ -126,7 +126,7 @@ const archiveData = [
     tags: { 
       people: ["susan", "ian"],
       places: ["south porcupine"],
-      activities: [""]
+      activities: []
     }
   },
   {
@@ -139,7 +139,7 @@ const archiveData = [
     tags: { 
       people: ["susan", "alan"],
       places: ["south porcupine"],
-      activities: [""]
+      activities: []
     }
   },
   {
@@ -152,7 +152,7 @@ const archiveData = [
     tags: { 
       people: ["susan", "alan"],
       places: ["south porcupine"],
-      activities: [""]
+      activities: []
     }
   },
   {
@@ -165,7 +165,7 @@ const archiveData = [
     tags: { 
       people: ["susan", "alan", "ken", "rob"],
       places: ["kirkland lake"],
-      activities: [""]
+      activities: []
     }
   },
   {
@@ -183,171 +183,158 @@ const archiveData = [
   },
   {
     id: 15,
-    title: "",
-    date: "",
+    title: "Birthday Party",
+    date: "1966",
     thumb: "images/thumbs/wattScan-110207-0015.jpg",
     web: "images/web/wattScan-110207-0015.jpg",
     full: "images/web/wattScan-110207-0015.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
-    }
-  },
-  {
-    id: 16,
-    title: "",
-    date: "",
-    thumb: "images/thumbs/wattScan-110207-0016.jpg",
-    web: "images/web/wattScan-110207-0016.jpg",
-    full: "images/web/wattScan-110207-0016.jpg",
-    tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["susan"],
+      places: ["south porcupine"],
+      activities: ["birthday"]
     }
   },
   {
     id: 17,
-    title: "",
-    date: "",
+    title: "Highlands",
+    date: "1964",
     thumb: "images/thumbs/wattScan-110207-0017.jpg",
     web: "images/web/wattScan-110207-0017.jpg",
     full: "images/web/wattScan-110207-0017.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["ian", "alan"],
+      places: ["scotland"],
+      activities: ["hiking"]
     }
   },
   {
     id: 18,
-    title: "",
-    date: "",
+    title: "Susan Sitting with Mum",
+    date: "1961",
     thumb: "images/thumbs/wattScan-110207-0018.jpg",
     web: "images/web/wattScan-110207-0018.jpg",
     full: "images/web/wattScan-110207-0018.jpg",
     tags: {
-      people: [],
-      places: [],
+      people: ["susan", "irene"],
+      places: ["south porcupine"],
       activities: []
     }
   },
   {
     id: 19,
-    title: "",
-    date: "",
+    title: "Susan Sitting with Dad",
+    date: "1963",
     thumb: "images/thumbs/wattScan-110207-0019.jpg",
     web: "images/web/wattScan-110207-0019.jpg",
     full: "images/web/wattScan-110207-0019.jpg",
     tags: {
-      people: [],
-      places: [],
+      people: ["susan", "ian", "alan"],
+      places: ["south porcupine"],
       activities: []
     }
   },
   {
     id: 20,
-    title: "",
-    date: "",
+    title: "Ready for a Dip",
+    date: "1963",
     thumb: "images/thumbs/wattScan-110207-0020.jpg",
     web: "images/web/wattScan-110207-0020.jpg",
     full: "images/web/wattScan-110207-0020.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["susan"],
+      places: ["south porcupine"],
+      activities: ["swimming"]
     }
   },
   {
     id: 21,
-    title: "",
-    date: "",
+    title: "Alan Sitting with Mum",
+    date: "1961",
     thumb: "images/thumbs/wattScan-110207-0021.jpg",
     web: "images/web/wattScan-110207-0021.jpg",
     full: "images/web/wattScan-110207-0021.jpg",
     tags: {
-      people: [],
-      places: [],
+      people: ["alan", "irene"],
+      places: ["south porcupine"],
       activities: []
     }
   },
   {
     id: 22,
-    title: "",
-    date: "",
+    title: "In the Garden with Nanny",
+    date: "1961",
     thumb: "images/thumbs/wattScan-110207-0022.jpg",
     web: "images/web/wattScan-110207-0022.jpg",
     full: "images/web/wattScan-110207-0022.jpg",
     tags: {
-      people: [],
-      places: [],
+      people: ["susan", "nanny"],
+      places: ["south porcupine"],
       activities: []
     }
   },
   {
     id: 23,
-    title: "",
-    date: "",
+    title: "Posing with the Flowers",
+    date: "1967",
     thumb: "images/thumbs/wattScan-110207-0023.jpg",
     web: "images/web/wattScan-110207-0023.jpg",
     full: "images/web/wattScan-110207-0023.jpg",
     tags: {
-      people: [],
-      places: [],
+      people: ["susan", "alan"],
+      places: ["south porcupine"],
       activities: []
     }
   },
   {
     id: 24,
-    title: "",
-    date: "",
+    title: "On the Couch",
+    date: "1961",
     thumb: "images/thumbs/wattScan-110207-0024.jpg",
     web: "images/web/wattScan-110207-0024.jpg",
     full: "images/web/wattScan-110207-0024.jpg",
     tags: {
-      people: [],
-      places: [],
+      people: ["susan", "alan"],
+      places: ["south porcupine"],
       activities: []
     }
   },
   {
     id: 25,
-    title: "",
-    date: "",
+    title: "Portrait of Ian",
+    date: "1961",
     thumb: "images/thumbs/wattScan-110207-0025.jpg",
     web: "images/web/wattScan-110207-0025.jpg",
     full: "images/web/wattScan-110207-0025.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["ian"],
+      places: ["south porcupine"],
+      activities: ["portrait"]
     }
   },
   {
     id: 26,
-    title: "",
-    date: "",
+    title: "All Dressed Up",
+    date: "1963",
     thumb: "images/thumbs/wattScan-110207-0026.jpg",
     web: "images/web/wattScan-110207-0026.jpg",
     full: "images/web/wattScan-110207-0026.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["ian", "irene"],
+      places: ["south porcupine"],
+      activities: ["portrait"]
     }
   },
   {
     id: 27,
-    title: "",
+    title: "Wheelbarrow",
     date: "",
     thumb: "images/thumbs/wattScan-110207-0027.jpg",
     web: "images/web/wattScan-110207-0027.jpg",
     full: "images/web/wattScan-110207-0027.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["ian", "susan", "alan"],
+      places: ["south porcupine"],
+      activities: ["yard work"]
     }
   },
   {
