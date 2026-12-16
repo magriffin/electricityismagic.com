@@ -339,197 +339,197 @@ const archiveData = [
   },
   {
     id: 28,
-    title: "",
+    title: "Ian in a Chair",
     date: "",
     thumb: "images/thumbs/wattScan-110207-0028.jpg",
     web: "images/web/wattScan-110207-0028.jpg",
     full: "images/web/wattScan-110207-0028.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["ian"],
+      places: ["south porcupine"],
+      activities: ["portrait"]
     }
   },
   {
     id: 29,
-    title: "",
-    date: "",
+    title: "Road Trip pt 1",
+    date: "1977",
     thumb: "images/thumbs/wattScan-110207-0029.jpg",
     web: "images/web/wattScan-110207-0029.jpg",
     full: "images/web/wattScan-110207-0029.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["ken", "ian"],
+      places: ["new brunswick"],
+      activities: ["vacation"]
     }
   },
   {
     id: 30,
-    title: "",
-    date: "",
+    title: "Road Trip pt 2",
+    date: "1977",
     thumb: "images/thumbs/wattScan-110207-0030.jpg",
     web: "images/web/wattScan-110207-0030.jpg",
     full: "images/web/wattScan-110207-0030.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["ken", "ian"],
+      places: ["peggy's cove", "nova scotia"],
+      activities: ["vacation"]
     }
   },
   {
     id: 31,
-    title: "",
-    date: "",
+    title: "On the Ferry",
+    date: "1977",
     thumb: "images/thumbs/wattScan-110207-0031.jpg",
     web: "images/web/wattScan-110207-0031.jpg",
     full: "images/web/wattScan-110207-0031.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["ken", "irene"],
+      places: ["pei", "ferry"],
+      activities: ["vacation"]
     }
   },
   {
     id: 32,
-    title: "",
-    date: "",
+    title: "Muscleman",
+    date: "1975",
     thumb: "images/thumbs/wattScan-110207-0032.jpg",
     web: "images/web/wattScan-110207-0032.jpg",
     full: "images/web/wattScan-110207-0032.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["ken", "ian"],
+      places: ["kitchener"],
+      activities: ["swimming"]
     }
   },
   {
     id: 33,
-    title: "",
+    title: "Ian in a Chair #2",
     date: "",
     thumb: "images/thumbs/wattScan-110207-0033.jpg",
     web: "images/web/wattScan-110207-0033.jpg",
     full: "images/web/wattScan-110207-0033.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["ian"],
+      places: ["south porcupine"],
+      activities: ["portrait"]
     }
   },
   {
     id: 34,
-    title: "",
-    date: "",
+    title: "Sandcastles",
+    date: "1974",
     thumb: "images/thumbs/wattScan-110207-0034.jpg",
     web: "images/web/wattScan-110207-0034.jpg",
     full: "images/web/wattScan-110207-0034.jpg",
     tags: {
-      people: [],
+      people: ["ken", "ian"],
       places: [],
-      activities: []
+      activities: ["beach"]
     }
   },
   {
     id: 35,
-    title: "",
-    date: "",
+    title: "Banff",
+    date: "1976",
     thumb: "images/thumbs/wattScan-110207-0035.jpg",
     web: "images/web/wattScan-110207-0035.jpg",
     full: "images/web/wattScan-110207-0035.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["irene", "susan", "ken"],
+      places: ["banff"],
+      activities: ["vacation"]
     }
   },
   {
     id: 36,
-    title: "",
-    date: "",
+    title: "Alan and Ken in the Yard",
+    date: "1971",
     thumb: "images/thumbs/wattScan-110207-0036.jpg",
     web: "images/web/wattScan-110207-0036.jpg",
     full: "images/web/wattScan-110207-0036.jpg",
     tags: {
-      people: [],
-      places: [],
+      people: ["alan", "ken"],
+      places: ["kitchener"],
       activities: []
     }
   },
   {
     id: 37,
-    title: "",
-    date: "",
+    title: "Alan and Ken in the Yard",
+    date: "1971",
     thumb: "images/thumbs/wattScan-110207-0037.jpg",
     web: "images/web/wattScan-110207-0037.jpg",
     full: "images/web/wattScan-110207-0037.jpg",
     tags: {
-      people: [],
-      places: [],
+      people: ["alan", "ken"],
+      places: ["kitchener"],
       activities: []
     }
   },
   {
     id: 38,
-    title: "",
-    date: "",
+    title: "Family Portrait",
+    date: "1969",
     thumb: "images/thumbs/wattScan-110207-0038.jpg",
     web: "images/web/wattScan-110207-0038.jpg",
     full: "images/web/wattScan-110207-0038.jpg",
     tags: {
-      people: [],
+      people: ["ian", "irene", "alan", "susan"],
       places: [],
-      activities: []
+      activities: ["portrait"]
     }
   },
   {
     id: 39,
-    title: "",
-    date: "",
+    title: "Waterfall",
+    date: "1968",
     thumb: "images/thumbs/wattScan-110207-0039.jpg",
     web: "images/web/wattScan-110207-0039.jpg",
     full: "images/web/wattScan-110207-0039.jpg",
     tags: {
-      people: [],
+      people: ["ian", "susan", "alan"],
       places: [],
-      activities: []
+      activities: ["vacation"]
     }
   },
   {
     id: 40,
-    title: "",
-    date: "",
+    title: "Susan in the Highlands",
+    date: "1965",
     thumb: "images/thumbs/wattScan-110207-0040.jpg",
     web: "images/web/wattScan-110207-0040.jpg",
     full: "images/web/wattScan-110207-0040.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["susan"],
+      places: ["scotland"],
+      activities: ["vacation"]
     }
   },
   {
     id: 41,
-    title: "",
-    date: "",
+    title: "Boarding in Tartan",
+    date: "1965",
     thumb: "images/thumbs/wattScan-110207-0041.jpg",
     web: "images/web/wattScan-110207-0041.jpg",
     full: "images/web/wattScan-110207-0041.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["irene", "susan", "alan"],
+      places: ["ferry"],
+      activities: ["vacation"]
     }
   },
   {
     id: 42,
-    title: "",
-    date: "",
+    title: "Ian and Alan on the Ferry",
+    date: "1965",
     thumb: "images/thumbs/wattScan-110207-0042.jpg",
     web: "images/web/wattScan-110207-0042.jpg",
     full: "images/web/wattScan-110207-0042.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["ian", "alan"],
+      places: ["atlantic ocean", "ferry"],
+      activities: ["vacation"]
     }
   },
   {
