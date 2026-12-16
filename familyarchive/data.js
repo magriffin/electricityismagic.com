@@ -398,7 +398,7 @@ const archiveData = [
     full: "images/web/wattScan-110207-0032.jpg",
     tags: {
       people: ["ken", "ian"],
-      places: ["kitchener"],
+      places: ["scotland"],
       activities: ["swimming"]
     }
   },
@@ -885,404 +885,404 @@ const archiveData = [
   },
   {
     id: 70,
-    title: "",
-    date: "",
+    title: "Figure Skating",
+    date: "1970",
     thumb: "images/thumbs/wattScan-110207-0070.jpg",
     web: "images/web/wattScan-110207-0070.jpg",
     full: "images/web/wattScan-110207-0070.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["susan"],
+      places: ["kitchener"],
+      activities: ["figure skating"]
     }
   },
   {
     id: 71,
-    title: "",
-    date: "",
+    title: "The Show Must Go On",
+    date: "1970",
     thumb: "images/thumbs/wattScan-110207-0071.jpg",
     web: "images/web/wattScan-110207-0071.jpg",
     full: "images/web/wattScan-110207-0071.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["susan"],
+      places: ["kitchener"],
+      activities: ["theatre"]
     }
   },
   {
     id: 72,
-    title: "",
-    date: "",
+    title: "Being Silly",
+    date: "1962",
     thumb: "images/thumbs/wattScan-110207-0072.jpg",
     web: "images/web/wattScan-110207-0072.jpg",
     full: "images/web/wattScan-110207-0072.jpg",
     tags: {
-      people: [],
-      places: [],
+      people: ["susan"],
+      places: ["south porcupine"],
       activities: []
     }
   },
   {
     id: 73,
-    title: "",
-    date: "",
+    title: "Playing Dress-Up",
+    date: "1963",
     thumb: "images/thumbs/wattScan-110207-0073.jpg",
     web: "images/web/wattScan-110207-0073.jpg",
     full: "images/web/wattScan-110207-0073.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["susan"],
+      places: ["south porcupine"],
+      activities: ["halloween"]
     }
   },
   {
     id: 74,
-    title: "",
-    date: "",
+    title: "Friends",
+    date: "1964",
     thumb: "images/thumbs/wattScan-110207-0074.jpg",
     web: "images/web/wattScan-110207-0074.jpg",
     full: "images/web/wattScan-110207-0074.jpg",
     tags: {
-      people: [],
-      places: [],
+      people: ["susan"],
+      places: ["south porcupine"],
       activities: []
     }
   },
   {
     id: 75,
-    title: "",
-    date: "",
+    title: "With Dolly",
+    date: "1962",
     thumb: "images/thumbs/wattScan-110207-0075.jpg",
     web: "images/web/wattScan-110207-0075.jpg",
     full: "images/web/wattScan-110207-0075.jpg",
     tags: {
-      people: [],
-      places: [],
+      people: ["susan"],
+      places: ["south porcupine"],
       activities: []
     }
   },
   {
     id: 76,
-    title: "",
-    date: "",
+    title: "Playing in the Snow",
+    date: "1963",
     thumb: "images/thumbs/wattScan-110207-0076.jpg",
     web: "images/web/wattScan-110207-0076.jpg",
     full: "images/web/wattScan-110207-0076.jpg",
     tags: {
-      people: [],
-      places: [],
+      people: ["susan"],
+      places: ["south porcupine"],
       activities: []
     }
   },
   {
     id: 77,
-    title: "",
-    date: "",
+    title: "Portrait of Susan",
+    date: "1969",
     thumb: "images/thumbs/wattScan-110207-0077.jpg",
     web: "images/web/wattScan-110207-0077.jpg",
     full: "images/web/wattScan-110207-0077.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["susan"],
+      places: ["kitchener"],
+      activities: ["portrait"]
     }
   },
   {
     id: 78,
-    title: "",
-    date: "",
+    title: "Witch",
+    date: "1964",
     thumb: "images/thumbs/wattScan-110207-0078.jpg",
     web: "images/web/wattScan-110207-0078.jpg",
     full: "images/web/wattScan-110207-0078.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["susan"],
+      places: ["south porcupine"],
+      activities: ["halloween"]
     }
   },
   {
     id: 79,
-    title: "",
-    date: "",
+    title: "Figure Skating Costume",
+    date: "1967",
     thumb: "images/thumbs/wattScan-110207-0079.jpg",
     web: "images/web/wattScan-110207-0079.jpg",
     full: "images/web/wattScan-110207-0079.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["susan"],
+      places: ["south porcupine"],
+      activities: ["figure skating"]
     }
   },
   {
     id: 80,
-    title: "",
-    date: "",
+    title: "Portrait on a Bike",
+    date: "1964",
     thumb: "images/thumbs/wattScan-110207-0080.jpg",
     web: "images/web/wattScan-110207-0080.jpg",
     full: "images/web/wattScan-110207-0080.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["susan"],
+      places: ["south porcupine"],
+      activities: ["biking"]
     }
   },
   {
     id: 81,
-    title: "",
-    date: "",
+    title: "Trimming the Tree",
+    date: "1964",
     thumb: "images/thumbs/wattScan-110207-0081.jpg",
     web: "images/web/wattScan-110207-0081.jpg",
     full: "images/web/wattScan-110207-0081.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["susan"],
+      places: ["south porcupine"],
+      activities: ["christmas"]
     }
   },
   {
     id: 82,
-    title: "",
-    date: "",
+    title: "Portrait with Flower",
+    date: "1964",
     thumb: "images/thumbs/wattScan-110207-0082.jpg",
     web: "images/web/wattScan-110207-0082.jpg",
     full: "images/web/wattScan-110207-0082.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["susan"],
+      places: ["south porcupine"],
+      activities: ["portrait"]
     }
   },
   {
     id: 83,
-    title: "",
-    date: "",
+    title: "Piano Performance",
+    date: "1964",
     thumb: "images/thumbs/wattScan-110207-0083.jpg",
     web: "images/web/wattScan-110207-0083.jpg",
     full: "images/web/wattScan-110207-0083.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["susan"],
+      places: ["south porcupine"],
+      activities: ["piano", "music"]
     }
   },
   {
     id: 84,
-    title: "",
-    date: "",
+    title: "Fun in Winter",
+    date: "1964",
     thumb: "images/thumbs/wattScan-110207-0084.jpg",
     web: "images/web/wattScan-110207-0084.jpg",
     full: "images/web/wattScan-110207-0084.jpg",
     tags: {
-      people: [],
-      places: [],
+      people: ["susan"],
+      places: ["south porcupine"],
       activities: []
     }
   },
   {
     id: 85,
-    title: "",
-    date: "",
+    title: "Outdoor Skate",
+    date: "1964",
     thumb: "images/thumbs/wattScan-110207-0085.jpg",
     web: "images/web/wattScan-110207-0085.jpg",
     full: "images/web/wattScan-110207-0085.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["susan"],
+      places: ["south porcupine"],
+      activities: ["figure skating"]
     }
   },
   {
     id: 86,
-    title: "",
-    date: "",
+    title: "Portrait in the Garden",
+    date: "1964",
     thumb: "images/thumbs/wattScan-110207-0086.jpg",
     web: "images/web/wattScan-110207-0086.jpg",
     full: "images/web/wattScan-110207-0086.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["susan"],
+      places: ["south porcupine"],
+      activities: ["portrait"]
     }
   },
   {
     id: 87,
-    title: "",
-    date: "",
+    title: "A Lovely Hat",
+    date: "1964",
     thumb: "images/thumbs/wattScan-110207-0087.jpg",
     web: "images/web/wattScan-110207-0087.jpg",
     full: "images/web/wattScan-110207-0087.jpg",
     tags: {
-      people: [],
-      places: [],
+      people: ["susan"],
+      places: ["south porcupine"],
       activities: []
     }
   },
   {
     id: 88,
-    title: "",
-    date: "",
+    title: "Winter Fun",
+    date: "1964",
     thumb: "images/thumbs/wattScan-110207-0088.jpg",
     web: "images/web/wattScan-110207-0088.jpg",
     full: "images/web/wattScan-110207-0088.jpg",
     tags: {
-      people: [],
-      places: [],
+      people: ["susan"],
+      places: ["south porcupine"],
       activities: []
     }
   },
   {
     id: 89,
-    title: "",
-    date: "",
+    title: "Top of the Couch",
+    date: "1964",
     thumb: "images/thumbs/wattScan-110207-0089.jpg",
     web: "images/web/wattScan-110207-0089.jpg",
     full: "images/web/wattScan-110207-0089.jpg",
     tags: {
-      people: [],
-      places: [],
+      people: ["susan"],
+      places: ["south porcupine"],
       activities: []
     }
   },
   {
     id: 90,
-    title: "",
-    date: "",
+    title: "Puppy",
+    date: "1964",
     thumb: "images/thumbs/wattScan-110207-0090.jpg",
     web: "images/web/wattScan-110207-0090.jpg",
     full: "images/web/wattScan-110207-0090.jpg",
     tags: {
-      people: [],
-      places: [],
+      people: ["susan"],
+      places: ["south porcupine"],
       activities: []
     }
   },
   {
     id: 91,
-    title: "",
-    date: "",
+    title: "Portrait on a Bike",
+    date: "1960",
     thumb: "images/thumbs/wattScan-110207-0091.jpg",
     web: "images/web/wattScan-110207-0091.jpg",
     full: "images/web/wattScan-110207-0091.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["susan"],
+      places: ["south porcupine"],
+      activities: ["biking"]
     }
   },
   {
     id: 92,
-    title: "",
-    date: "",
+    title: "Ready for a Swim",
+    date: "1960",
     thumb: "images/thumbs/wattScan-110207-0092.jpg",
     web: "images/web/wattScan-110207-0092.jpg",
     full: "images/web/wattScan-110207-0092.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["susan"],
+      places: ["beach"],
+      activities: ["swimming"]
     }
   },
   {
     id: 93,
-    title: "",
-    date: "",
+    title: "Toboganning",
+    date: "1960",
     thumb: "images/thumbs/wattScan-110207-0093.jpg",
     web: "images/web/wattScan-110207-0093.jpg",
     full: "images/web/wattScan-110207-0093.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["susan"],
+      places: ["south porcupine"],
+      activities: ["toboganning"]
     }
   },
   {
     id: 94,
-    title: "",
-    date: "",
+    title: "Learning to Ride",
+    date: "1960",
     thumb: "images/thumbs/wattScan-110207-0094.jpg",
     web: "images/web/wattScan-110207-0094.jpg",
     full: "images/web/wattScan-110207-0094.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["susan"],
+      places: ["south porcupine"],
+      activities: ["biking"]
     }
   },
   {
     id: 95,
-    title: "",
-    date: "",
+    title: "Furry Friend",
+    date: "1960",
     thumb: "images/thumbs/wattScan-110207-0095.jpg",
     web: "images/web/wattScan-110207-0095.jpg",
     full: "images/web/wattScan-110207-0095.jpg",
     tags: {
-      people: [],
-      places: [],
+      people: ["susan"],
+      places: ["south porcupine"],
       activities: []
     }
   },
   {
     id: 96,
-    title: "",
-    date: "",
+    title: "Red Coat",
+    date: "1960",
     thumb: "images/thumbs/wattScan-110207-0096.jpg",
     web: "images/web/wattScan-110207-0096.jpg",
     full: "images/web/wattScan-110207-0096.jpg",
     tags: {
-      people: [],
+      people: ["susan"],
       places: [],
       activities: []
     }
   },
   {
     id: 97,
-    title: "",
-    date: "",
+    title: "Hello?",
+    date: "1960",
     thumb: "images/thumbs/wattScan-110207-0097.jpg",
     web: "images/web/wattScan-110207-0097.jpg",
     full: "images/web/wattScan-110207-0097.jpg",
     tags: {
-      people: [],
-      places: [],
+      people: ["susan"],
+      places: ["south porcupine"],
       activities: []
     }
   },
   {
     id: 98,
-    title: "",
-    date: "",
+    title: "Dreaming",
+    date: "1960",
     thumb: "images/thumbs/wattScan-110207-0098.jpg",
     web: "images/web/wattScan-110207-0098.jpg",
     full: "images/web/wattScan-110207-0098.jpg",
     tags: {
-      people: [],
-      places: [],
+      people: ["susan"],
+      places: ["south porcupine"],
       activities: []
     }
   },
   {
     id: 99,
-    title: "",
-    date: "",
+    title: "Finished the Puzzle",
+    date: "1960",
     thumb: "images/thumbs/wattScan-110207-0099.jpg",
     web: "images/web/wattScan-110207-0099.jpg",
     full: "images/web/wattScan-110207-0099.jpg",
     tags: {
-      people: [],
-      places: [],
+      people: ["susan"],
+      places: ["south porcupine"],
       activities: []
     }
   },
   {
     id: 100,
-    title: "",
-    date: "",
+    title: "Baby in a Tub",
+    date: "1960",
     thumb: "images/thumbs/wattScan-110207-0100.jpg",
     web: "images/web/wattScan-110207-0100.jpg",
     full: "images/web/wattScan-110207-0100.jpg",
     tags: {
-      people: [],
-      places: [],
+      people: ["alan"],
+      places: ["south porcupine"],
       activities: []
     }
   },
