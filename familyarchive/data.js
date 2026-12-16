@@ -35,7 +35,7 @@ const archiveData = [
     tags: { 
       people: ["susan", "alan", "irene", "nanny"],
       places: ["south porcupine"],
-      activities: [""]
+      activities: []
     }
   },
   {
@@ -327,7 +327,7 @@ const archiveData = [
   {
     id: 27,
     title: "Wheelbarrow",
-    date: "",
+    date: "1965",
     thumb: "images/thumbs/wattScan-110207-0027.jpg",
     web: "images/web/wattScan-110207-0027.jpg",
     full: "images/web/wattScan-110207-0027.jpg",
@@ -385,7 +385,7 @@ const archiveData = [
     full: "images/web/wattScan-110207-0031.jpg",
     tags: {
       people: ["ken", "irene"],
-      places: ["pei", "ferry"],
+      places: ["prince edward island", "ferry"],
       activities: ["vacation"]
     }
   },
@@ -534,353 +534,353 @@ const archiveData = [
   },
   {
     id: 43,
-    title: "",
-    date: "",
+    title: "By the Lake",
+    date: "1964",
     thumb: "images/thumbs/wattScan-110207-0043.jpg",
     web: "images/web/wattScan-110207-0043.jpg",
     full: "images/web/wattScan-110207-0043.jpg",
     tags: {
-      people: [],
+      people: ["ian", "susan", "alan"],
       places: [],
       activities: []
     }
   },
   {
     id: 44,
-    title: "",
-    date: "",
+    title: "Sitting with Grandpa",
+    date: "1961",
     thumb: "images/thumbs/wattScan-110207-0044.jpg",
     web: "images/web/wattScan-110207-0044.jpg",
     full: "images/web/wattScan-110207-0044.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["susan", "alan"],
+      places: ["south porcupine"],
+      activities: ["portrait"]
     }
   },
   {
     id: 45,
-    title: "",
-    date: "",
+    title: "Yard Games",
+    date: "1958",
     thumb: "images/thumbs/wattScan-110207-0045.jpg",
     web: "images/web/wattScan-110207-0045.jpg",
     full: "images/web/wattScan-110207-0045.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["ian", "susan"],
+      places: ["mattawa"],
+      activities: ["games"]
     }
   },
   {
     id: 46,
-    title: "",
-    date: "",
+    title: "Sunday Best",
+    date: "1957",
     thumb: "images/thumbs/wattScan-110207-0046.jpg",
     web: "images/web/wattScan-110207-0046.jpg",
     full: "images/web/wattScan-110207-0046.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["ian", "irene", "susan"],
+      places: ["mattawa"],
+      activities: ["portrait"]
     }
   },
   {
     id: 47,
-    title: "",
-    date: "",
+    title: "Ian and Susan at the Lake",
+    date: "1959",
     thumb: "images/thumbs/wattScan-110207-0047.jpg",
     web: "images/web/wattScan-110207-0047.jpg",
     full: "images/web/wattScan-110207-0047.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["ian", "susan"],
+      places: ["south porcupine"],
+      activities: ["portrait"]
     }
   },
   {
     id: 48,
-    title: "",
-    date: "",
+    title: "Swing",
+    date: "1959",
     thumb: "images/thumbs/wattScan-110207-0048.jpg",
     web: "images/web/wattScan-110207-0048.jpg",
     full: "images/web/wattScan-110207-0048.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["irene", "susan"],
+      places: ["south porcupine"],
+      activities: ["playground"]
     }
   },
   {
     id: 49,
-    title: "",
-    date: "",
+    title: "Arctic Watershed",
+    date: "1959",
     thumb: "images/thumbs/wattScan-110207-0049.jpg",
     web: "images/web/wattScan-110207-0049.jpg",
     full: "images/web/wattScan-110207-0049.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["irene", "susan"],
+      places: ["sesekinika", "trans-canada highway"],
+      activities: ["road trip", "vacation"]
     }
   },
   {
     id: 50,
-    title: "",
-    date: "",
+    title: "Susan and Nanny on a Bench",
+    date: "1959",
     thumb: "images/thumbs/wattScan-110207-0050.jpg",
     web: "images/web/wattScan-110207-0050.jpg",
     full: "images/web/wattScan-110207-0050.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["susan", "nanny"],
+      places: ["south porcupine"],
+      activities: ["portrait"]
     }
   },
   {
     id: 51,
-    title: "",
-    date: "",
+    title: "Newborn (Ken)",
+    date: "1970",
     thumb: "images/thumbs/wattScan-110207-0051.jpg",
     web: "images/web/wattScan-110207-0051.jpg",
     full: "images/web/wattScan-110207-0051.jpg",
     tags: {
-      people: [],
-      places: [],
+      people: ["ken"],
+      places: ["kitchener"],
       activities: []
     }
   },
   {
     id: 52,
-    title: "",
-    date: "",
+    title: "Curious George",
+    date: "1972",
     thumb: "images/thumbs/wattScan-110207-0052.jpg",
     web: "images/web/wattScan-110207-0052.jpg",
     full: "images/web/wattScan-110207-0052.jpg",
     tags: {
-      people: [],
-      places: [],
+      people: ["ken"],
+      places: ["kitchener"],
       activities: []
     }
   },
   {
     id: 53,
-    title: "",
-    date: "",
+    title: "Snowsuit",
+    date: "1972",
     thumb: "images/thumbs/wattScan-110207-0053.jpg",
     web: "images/web/wattScan-110207-0053.jpg",
     full: "images/web/wattScan-110207-0053.jpg",
     tags: {
-      people: [],
-      places: [],
+      people: ["ken"],
+      places: ["kitchener"],
       activities: []
     }
   },
   {
     id: 54,
-    title: "",
-    date: "",
+    title: "Ken",
+    date: "1977",
     thumb: "images/thumbs/wattScan-110207-0054.jpg",
     web: "images/web/wattScan-110207-0054.jpg",
     full: "images/web/wattScan-110207-0054.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["ken"],
+      places: ["kitchener"],
+      activities: ["portrait"]
     }
   },
   {
     id: 55,
-    title: "",
-    date: "",
+    title: "Shivers after a Dip",
+    date: "1977",
     thumb: "images/thumbs/wattScan-110207-0055.jpg",
     web: "images/web/wattScan-110207-0055.jpg",
     full: "images/web/wattScan-110207-0055.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["ken"],
+      places: ["kitchener"],
+      activities: ["swimming"]
     }
   },
   {
     id: 56,
-    title: "",
-    date: "",
+    title: "Through the Fence",
+    date: "1977",
     thumb: "images/thumbs/wattScan-110207-0056.jpg",
     web: "images/web/wattScan-110207-0056.jpg",
     full: "images/web/wattScan-110207-0056.jpg",
     tags: {
-      people: [],
-      places: [],
+      people: ["ken"],
+      places: ["kitchener"],
       activities: []
     }
   },
   {
     id: 57,
-    title: "",
-    date: "",
+    title: "Bunny Costumer",
+    date: "1975",
     thumb: "images/thumbs/wattScan-110207-0057.jpg",
     web: "images/web/wattScan-110207-0057.jpg",
     full: "images/web/wattScan-110207-0057.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["ken"],
+      places: ["myrtle beach"],
+      activities: ["road trip", "vacation"]
     }
   },
   {
     id: 58,
-    title: "",
-    date: "",
+    title: "Coastline",
+    date: "1977",
     thumb: "images/thumbs/wattScan-110207-0058.jpg",
     web: "images/web/wattScan-110207-0058.jpg",
     full: "images/web/wattScan-110207-0058.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["ken"],
+      places: ["nova scotia"],
+      activities: ["vacation", "road trip"]
     }
   },
   {
     id: 59,
-    title: "",
-    date: "",
+    title: "History Buff",
+    date: "1977",
     thumb: "images/thumbs/wattScan-110207-0059.jpg",
     web: "images/web/wattScan-110207-0059.jpg",
     full: "images/web/wattScan-110207-0059.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["ken"],
+      places: ["nova scotia"],
+      activities: ["vacation", "road trip"]
     }
   },
   {
     id: 60,
-    title: "",
-    date: "",
+    title: "Bison Riding",
+    date: "1977",
     thumb: "images/thumbs/wattScan-110207-0060.jpg",
     web: "images/web/wattScan-110207-0060.jpg",
     full: "images/web/wattScan-110207-0060.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["ken"],
+      places: ["nova scotia"],
+      activities: ["vacation", "road trip"]
     }
   },
   {
     id: 61,
-    title: "",
-    date: "",
+    title: "Prepping the Sandcastle",
+    date: "1977",
     thumb: "images/thumbs/wattScan-110207-0061.jpg",
     web: "images/web/wattScan-110207-0061.jpg",
     full: "images/web/wattScan-110207-0061.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["ken"],
+      places: ["beach"],
+      activities: ["swimming", "vacation", "road trip"]
     }
   },
   {
     id: 62,
-    title: "",
-    date: "",
+    title: "Relaxing at the Beach",
+    date: "1977",
     thumb: "images/thumbs/wattScan-110207-0062.jpg",
     web: "images/web/wattScan-110207-0062.jpg",
     full: "images/web/wattScan-110207-0062.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["irene", "ken"],
+      places: ["beach"],
+      activities: ["swimming", "vacation", "road trip"]
     }
   },
   {
     id: 63,
-    title: "",
-    date: "",
+    title: "No Entry",
+    date: "1977",
     thumb: "images/thumbs/wattScan-110207-0063.jpg",
     web: "images/web/wattScan-110207-0063.jpg",
     full: "images/web/wattScan-110207-0063.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["ken"],
+      places: ["nova scotia"],
+      activities: ["vacation", "road trip"]
     }
   },
   {
     id: 64,
-    title: "",
-    date: "",
+    title: "Well Well Well",
+    date: "1977",
     thumb: "images/thumbs/wattScan-110207-0064.jpg",
     web: "images/web/wattScan-110207-0064.jpg",
     full: "images/web/wattScan-110207-0064.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["ken"],
+      places: ["nova scotia"],
+      activities: ["vacation", "road trip"]
     }
   },
   {
     id: 65,
-    title: "",
-    date: "",
+    title: "Humpty Dumpty",
+    date: "1977",
     thumb: "images/thumbs/wattScan-110207-0065.jpg",
     web: "images/web/wattScan-110207-0065.jpg",
     full: "images/web/wattScan-110207-0065.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["ken"],
+      places: ["prince edward island"],
+      activities: ["road trip", "vacation"]
     }
   },
   {
     id: 66,
-    title: "",
-    date: "",
+    title: "In the Grass",
+    date: "1977",
     thumb: "images/thumbs/wattScan-110207-0066.jpg",
     web: "images/web/wattScan-110207-0066.jpg",
     full: "images/web/wattScan-110207-0066.jpg",
     tags: {
-      people: [],
+      people: ["ken"],
       places: [],
-      activities: []
+      activities: ["portrait"]
     }
   },
   {
     id: 67,
-    title: "",
+    title: "Lift from the Knees",
     date: "",
     thumb: "images/thumbs/wattScan-110207-0067.jpg",
     web: "images/web/wattScan-110207-0067.jpg",
     full: "images/web/wattScan-110207-0067.jpg",
     tags: {
-      people: [],
+      people: ["ken"],
       places: [],
-      activities: []
+      activities: ["vacation", "road trip"]
     }
   },
   {
     id: 68,
-    title: "",
-    date: "",
+    title: "Ruins",
+    date: "1977",
     thumb: "images/thumbs/wattScan-110207-0068.jpg",
     web: "images/web/wattScan-110207-0068.jpg",
     full: "images/web/wattScan-110207-0068.jpg",
     tags: {
-      people: [],
+      people: ["ken"],
       places: [],
-      activities: []
+      activities: ["vacation", "road trip"]
     }
   },
   {
     id: 69,
-    title: "",
-    date: "",
+    title: "Shoreline",
+    date: "1977",
     thumb: "images/thumbs/wattScan-110207-0069.jpg",
     web: "images/web/wattScan-110207-0069.jpg",
     full: "images/web/wattScan-110207-0069.jpg",
     tags: {
-      people: [],
+      people: ["ken"],
       places: [],
-      activities: []
+      activities: ["vacation", "road trip"]
     }
   },
   {
