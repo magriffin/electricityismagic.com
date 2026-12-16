@@ -15,27 +15,27 @@ const archiveData = [
   {
     id: 2,
     title: "Portrait of Irene",
-    date: "1964",
+    date: "1960",
     thumb: "images/thumbs/wattScan-110207-0002.jpg",
     web: "images/web/wattScan-110207-0002.jpg",
     full: "images/web/wattScan-110207-0002.jpg",
     tags: { 
       people: ["irene"],
-      places: ["south porcupine"],
-      activities: ["portrait"]
+      places: ["ottawa"],
+      activities: ["portrait", "vacation"]
     }
   },
   {
     id: 3,
     title: "In the Garden",
-    date: "1959",
+    date: "1961",
     thumb: "images/thumbs/wattScan-110207-0003.jpg",
     web: "images/web/wattScan-110207-0003.jpg",
     full: "images/web/wattScan-110207-0003.jpg",
     tags: { 
       people: ["susan", "alan", "irene", "nanny"],
-      places: ["south porcupine"],
-      activities: []
+      places: ["ottawa"],
+      activities: ["vacation"]
     }
   },
   {
@@ -2289,28 +2289,28 @@ const archiveData = [
   },
   {
     id: 178,
-    title: "",
-    date: "",
+    title: "Portrait of Irene and Susan",
+    date: "1961",
     thumb: "images/thumbs/wattScan-110207-0178.jpg",
     web: "images/web/wattScan-110207-0178.jpg",
     full: "images/web/wattScan-110207-0178.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["irene", "susan"],
+      places: ["ottawa"],
+      activities: ["vacation", "portrait"]
     }
   },
   {
     id: 179,
-    title: "",
-    date: "",
+    title: "Parliament Hill",
+    date: "1961",
     thumb: "images/thumbs/wattScan-110207-0179.jpg",
     web: "images/web/wattScan-110207-0179.jpg",
     full: "images/web/wattScan-110207-0179.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["irene", "susan", "nanny"],
+      places: ["ottawa"],
+      activities: ["vacation"]
     }
   }
 ];
