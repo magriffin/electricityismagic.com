@@ -15,7 +15,7 @@ const archiveData = [
   {
     id: 2,
     title: "Portrait of Irene",
-    date: "1960",
+    date: "1961",
     thumb: "images/thumbs/wattScan-110207-0002.jpg",
     web: "images/web/wattScan-110207-0002.jpg",
     full: "images/web/wattScan-110207-0002.jpg",
