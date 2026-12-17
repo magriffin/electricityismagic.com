@@ -436,7 +436,7 @@ const archiveData = [
     web: "images/web/wattScan-110207-0035.jpg",
     full: "images/web/wattScan-110207-0035.jpg",
     tags: {
-      people: ["irene", "susan", "ken"],
+      people: ["irene", "susan", "alan"],
       places: ["banff"],
       activities: ["vacation"]
     }
@@ -1549,7 +1549,7 @@ const archiveData = [
   {
     id: 121,
     title: "Christmas Decorations",
-    date: "1963",
+    date: "1964",
     thumb: "images/thumbs/wattScan-110207-0121.jpg",
     web: "images/web/wattScan-110207-0121.jpg",
     full: "images/web/wattScan-110207-0121.jpg",
@@ -1561,132 +1561,132 @@ const archiveData = [
   },
   {
     id: 122,
-    title: "",
-    date: "",
+    title: "Portrait of Alan",
+    date: "1965",
     thumb: "images/thumbs/wattScan-110207-0122.jpg",
     web: "images/web/wattScan-110207-0122.jpg",
     full: "images/web/wattScan-110207-0122.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["alan"],
+      places: ["south porcupine"],
+      activities: ["portrait"]
     }
   },
   {
     id: 123,
-    title: "",
-    date: "",
+    title: "Training Wheels",
+    date: "1966",
     thumb: "images/thumbs/wattScan-110207-0123.jpg",
     web: "images/web/wattScan-110207-0123.jpg",
     full: "images/web/wattScan-110207-0123.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["alan"],
+      places: ["south porcupine"],
+      activities: ["biking"]
     }
   },
   {
     id: 124,
-    title: "",
-    date: "",
+    title: "Say Cheese?",
+    date: "1966",
     thumb: "images/thumbs/wattScan-110207-0124.jpg",
     web: "images/web/wattScan-110207-0124.jpg",
     full: "images/web/wattScan-110207-0124.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["alan"],
+      places: ["south porcupine"],
+      activities: ["biking"]
     }
   },
   {
     id: 125,
-    title: "",
-    date: "",
+    title: "Gap Tooth",
+    date: "1968",
     thumb: "images/thumbs/wattScan-110207-0125.jpg",
     web: "images/web/wattScan-110207-0125.jpg",
     full: "images/web/wattScan-110207-0125.jpg",
     tags: {
-      people: [],
-      places: [],
+      people: ["alan"],
+      places: ["south porcupine"],
       activities: []
     }
   },
   {
     id: 126,
-    title: "",
-    date: "",
+    title: "Banff",
+    date: "1976",
     thumb: "images/thumbs/wattScan-110207-0126.jpg",
     web: "images/web/wattScan-110207-0126.jpg",
     full: "images/web/wattScan-110207-0126.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["alan"],
+      places: ["banff"],
+      activities: ["vacation"]
     }
   },
   {
     id: 127,
-    title: "",
-    date: "",
+    title: "Hunting",
+    date: "1967",
     thumb: "images/thumbs/wattScan-110207-0127.jpg",
     web: "images/web/wattScan-110207-0127.jpg",
     full: "images/web/wattScan-110207-0127.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["alan"],
+      places: ["south porcupine"],
+      activities: ["hunting"]
     }
   },
   {
     id: 128,
-    title: "",
-    date: "",
+    title: "Teeing Up",
+    date: "1976",
     thumb: "images/thumbs/wattScan-110207-0128.jpg",
     web: "images/web/wattScan-110207-0128.jpg",
     full: "images/web/wattScan-110207-0128.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["alan"],
+      places: ["kitchener"],
+      activities: ["golfing", "sports"]
     }
   },
   {
     id: 129,
-    title: "",
-    date: "",
+    title: "Trombone",
+    date: "1983",
     thumb: "images/thumbs/wattScan-110207-0129.jpg",
     web: "images/web/wattScan-110207-0129.jpg",
     full: "images/web/wattScan-110207-0129.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["ken"],
+      places: ["kitchener"],
+      activities: ["trombone", "music"]
     }
   },
   {
     id: 130,
-    title: "",
-    date: "",
+    title: "Irene and Alan in Scotland",
+    date: "1965",
     thumb: "images/thumbs/wattScan-110207-0130.jpg",
     web: "images/web/wattScan-110207-0130.jpg",
     full: "images/web/wattScan-110207-0130.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["irene", "alan"],
+      places: ["scotland"],
+      activities: ["vacation"]
     }
   },
   {
     id: 131,
-    title: "",
-    date: "",
+    title: "Cliffs of Scotland",
+    date: "1965",
     thumb: "images/thumbs/wattScan-110207-0131.jpg",
     web: "images/web/wattScan-110207-0131.jpg",
     full: "images/web/wattScan-110207-0131.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["ian", "alan", "chris"],
+      places: ["scotland"],
+      activities: ["vacation"]
     }
   },
   {
