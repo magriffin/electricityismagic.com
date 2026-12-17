@@ -1691,119 +1691,119 @@ const archiveData = [
   },
   {
     id: 132,
-    title: "",
-    date: "",
+    title: "Elegant Luncheon",
+    date: "1965",
     thumb: "images/thumbs/wattScan-110207-0132.jpg",
     web: "images/web/wattScan-110207-0132.jpg",
     full: "images/web/wattScan-110207-0132.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["irene", "susan", "alan"],
+      places: ["ferry"],
+      activities: ["vacation"]
     }
   },
   {
     id: 133,
-    title: "",
-    date: "",
+    title: "Montreal",
+    date: "1965",
     thumb: "images/thumbs/wattScan-110207-0133.jpg",
     web: "images/web/wattScan-110207-0133.jpg",
     full: "images/web/wattScan-110207-0133.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["irene", "susan", "alan"],
+      places: ["montreal", "ferry"],
+      activities: ["vacation"]
     }
   },
   {
     id: 134,
-    title: "",
-    date: "",
+    title: "Hiking through History",
+    date: "1965",
     thumb: "images/thumbs/wattScan-110207-0134.jpg",
     web: "images/web/wattScan-110207-0134.jpg",
     full: "images/web/wattScan-110207-0134.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["irene", "susan", "alan", "chris"],
+      places: ["scotland"],
+      activities: ["vacation"]
     }
   },
   {
     id: 135,
-    title: "",
-    date: "",
+    title: "Cricket",
+    date: "1965",
     thumb: "images/thumbs/wattScan-110207-0135.jpg",
     web: "images/web/wattScan-110207-0135.jpg",
     full: "images/web/wattScan-110207-0135.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["ian", "alan"],
+      places: ["south porcupine"],
+      activities: ["sports"]
     }
   },
   {
     id: 136,
-    title: "",
-    date: "",
+    title: "A View out to Sea",
+    date: "1965",
     thumb: "images/thumbs/wattScan-110207-0136.jpg",
     web: "images/web/wattScan-110207-0136.jpg",
     full: "images/web/wattScan-110207-0136.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["irene", "alan"],
+      places: ["scotland"],
+      activities: ["vacation"]
     }
   },
   {
     id: 137,
-    title: "",
-    date: "",
+    title: "New Friends",
+    date: "1965",
     thumb: "images/thumbs/wattScan-110207-0137.jpg",
     web: "images/web/wattScan-110207-0137.jpg",
     full: "images/web/wattScan-110207-0137.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["irene", "susan", "alan"],
+      places: ["scotland"],
+      activities: ["vacation"]
     }
   },
   {
     id: 138,
-    title: "",
-    date: "",
+    title: "Show-Offs",
+    date: "1975",
     thumb: "images/thumbs/wattScan-110207-0138.jpg",
     web: "images/web/wattScan-110207-0138.jpg",
     full: "images/web/wattScan-110207-0138.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["ian", "ken"],
+      places: ["scotland"],
+      activities: ["vacation"]
     }
   },
   {
     id: 139,
-    title: "",
-    date: "",
+    title: "Dressed Up Together",
+    date: "1966",
     thumb: "images/thumbs/wattScan-110207-0139.jpg",
     web: "images/web/wattScan-110207-0139.jpg",
     full: "images/web/wattScan-110207-0139.jpg",
     tags: {
-      people: [],
-      places: [],
+      people: ["susan", "alan"],
+      places: ["south porcupine"],
       activities: []
     }
   },
   {
     id: 140,
-    title: "",
-    date: "",
+    title: "Departure",
+    date: "1965",
     thumb: "images/thumbs/wattScan-110207-0140.jpg",
     web: "images/web/wattScan-110207-0140.jpg",
     full: "images/web/wattScan-110207-0140.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["ian", "susan", "alan"],
+      places: ["montreal", "ferry"],
+      activities: ["vacation"]
     }
   },
   {
