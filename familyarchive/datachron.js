@@ -21,8 +21,8 @@ const archiveData = [
     full: "images/web/wattScan-110207-0010.jpg",
     tags: { 
       people: ["susan", "ian"],
-      places: ["south porcupine"],
-      activities: []
+      places: ["mattawa"],
+      activities: ["games"]
     }
   },
   {
@@ -35,7 +35,7 @@ const archiveData = [
     tags: { 
       people: ["ian", "susan"],
       places: ["mattawa"],
-      activities: ["games"]
+      activities: ["games", "sports"]
     }
   },
   {
@@ -1438,7 +1438,7 @@ const archiveData = [
     full: "images/web/wattScan-110207-0139.jpg",
     tags: { 
       people: ["susan", "alan"],
-      places: ["scotlant"],
+      places: ["scotland"],
       activities: []
     }
   },
@@ -1938,8 +1938,8 @@ const archiveData = [
   },
   {
     id: 57,
-    title: "Bunny Costumer",
-    date: "1975",
+    title: "Bunny Costume",
+    date: "1973",
     thumb: "images/thumbs/wattScan-110207-0057.jpg",
     web: "images/web/wattScan-110207-0057.jpg",
     full: "images/web/wattScan-110207-0057.jpg",
@@ -2277,7 +2277,7 @@ const archiveData = [
   {
     id: 28,
     title: "Ian in a Chair",
-    date: "",
+    date: "1960",
     thumb: "images/thumbs/wattScan-110207-0028.jpg",
     web: "images/web/wattScan-110207-0028.jpg",
     full: "images/web/wattScan-110207-0028.jpg",
@@ -2290,7 +2290,7 @@ const archiveData = [
   {
     id: 33,
     title: "Ian in a Chair #2",
-    date: "",
+    date: "1960",
     thumb: "images/thumbs/wattScan-110207-0033.jpg",
     web: "images/web/wattScan-110207-0033.jpg",
     full: "images/web/wattScan-110207-0033.jpg",
@@ -2303,13 +2303,13 @@ const archiveData = [
   {
     id: 67,
     title: "Lift from the Knees",
-    date: "",
+    date: "1977",
     thumb: "images/thumbs/wattScan-110207-0067.jpg",
     web: "images/web/wattScan-110207-0067.jpg",
     full: "images/web/wattScan-110207-0067.jpg",
     tags: { 
       people: ["ken"],
-      places: [],
+      places: ["nova scotia"],
       activities: ["vacation", "road trip"]
     }
   }
