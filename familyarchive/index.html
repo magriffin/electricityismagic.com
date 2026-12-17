@@ -8,9 +8,26 @@
 </head>
 <body>
 
-  <!-- Top Navigation -->
-  <header>
-    <h1 id="home-btn">The Watt Family Archive</h1>
+  <!-- Top Navigation & Collapsible Tag Drawer -->
+  <header id="site-header">
+    <div class="header-left">
+      <div class="header-top-row">
+        <h1 id="home-btn">The Watt Family Archive</h1>
+        <button
+          type="button"
+          id="toggle-browser-btn"
+          class="browser-toggle-btn"
+          aria-expanded="false"
+          aria-controls="tag-browser"
+        >
+          <span class="toggle-chevron" aria-hidden="true">&#9662;</span>
+          <span>People, Places &amp; Activities</span>
+        </button>
+      </div>
+
+      <nav id="tag-browser" aria-label="Browse by tag" class="tag-browser" hidden></nav>
+    </div>
+
     <div id="active-filter-bar" class="hidden">
       <div id="active-filter-tags" class="active-filter-tags" aria-live="polite"></div>
       <button type="button" id="clear-filter-btn">Back to All Photos</button>
@@ -19,20 +36,6 @@
 
   <!-- Main Thumbnail Grid -->
   <main>
-    <div class="browser-controls">
-      <button
-        type="button"
-        id="toggle-browser-btn"
-        class="browser-toggle-btn"
-        aria-expanded="false"
-        aria-controls="tag-browser"
-      >
-        <span class="toggle-chevron" aria-hidden="true">&#9662;</span>
-        <span>People, Places &amp; Activities</span>
-      </button>
-    </div>
-
-    <nav id="tag-browser" aria-label="Browse by tag" class="tag-browser" hidden></nav>
     <div id="gallery-grid" class="grid-container"></div>
   </main>
 
