@@ -1,7 +1,7 @@
 const archiveData = [
   {
     id: 1,
-    title: "Clowning Around",
+    title: "Clowns",
     date: "1963",
     thumb: "images/thumbs/wattScan-110207-0001.jpg",
     web: "images/web/wattScan-110207-0001.jpg",
@@ -1288,14 +1288,14 @@ const archiveData = [
   },
   {
     id: 101,
-    title: "",
-    date: "",
+    title: "Reclining Nude",
+    date: "1960",
     thumb: "images/thumbs/wattScan-110207-0101.jpg",
     web: "images/web/wattScan-110207-0101.jpg",
     full: "images/web/wattScan-110207-0101.jpg",
     tags: {
-      people: [],
-      places: [],
+      people: ["alan"],
+      places: ["south porcupine"],
       activities: []
     }
   },
