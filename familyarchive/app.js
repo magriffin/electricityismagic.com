@@ -33,31 +33,47 @@ function getUniqueCategoryTags(category) {
   return Array.from(set).sort((a, b) => a.localeCompare(b));
 }
 
-// Open or close the header tag drawer with top-left outward/downward motion
+// Open or close the header tag drawer with smooth height + top-left outward/downward motion
 function setBrowserOpen(open) {
   isBrowserOpen = open;
   toggleBrowserBtn.setAttribute('aria-expanded', String(open));
 
   if (open) {
     tagBrowser.hidden = false;
+    tagBrowser.style.maxHeight = '0px';
+
     requestAnimationFrame(() => {
-      if (isBrowserOpen) {
-        tagBrowser.classList.add('is-open');
-      }
+      if (!isBrowserOpen) return;
+      const targetHeight = tagBrowser.scrollHeight + 24; // Include padding buffer
+      tagBrowser.classList.add('is-open');
+      tagBrowser.style.maxHeight = `${targetHeight}px`;
     });
   } else {
-    tagBrowser.classList.remove('is-open');
-    tagBrowser.addEventListener(
-      'transitionend',
-      () => {
-        if (!isBrowserOpen) {
-          tagBrowser.hidden = true;
-        }
-      },
-      { once: true }
-    );
+    tagBrowser.style.maxHeight = `${tagBrowser.scrollHeight}px`;
+    requestAnimationFrame(() => {
+      if (isBrowserOpen) return;
+      tagBrowser.classList.remove('is-open');
+      tagBrowser.style.maxHeight = '0px';
+    });
+
+    const onCloseEnd = (event) => {
+      if (event.target !== tagBrowser) return;
+      tagBrowser.removeEventListener('transitionend', onCloseEnd);
+      if (!isBrowserOpen) {
+        tagBrowser.hidden = true;
+        tagBrowser.style.maxHeight = '';
+      }
+    };
+    tagBrowser.addEventListener('transitionend', onCloseEnd);
   }
 }
+
+// Keep max-height accurate if window resizes while drawer is open
+window.addEventListener('resize', () => {
+  if (isBrowserOpen && !tagBrowser.hidden) {
+    tagBrowser.style.maxHeight = `${tagBrowser.scrollHeight + 24}px`;
+  }
+});
 
 // 0. Render Collapsible Tag Browser inside Header
 function renderTagBrowser() {
@@ -95,6 +111,10 @@ function renderTagBrowser() {
 
     tagBrowser.appendChild(row);
   });
+
+  if (isBrowserOpen && !tagBrowser.hidden) {
+    tagBrowser.style.maxHeight = `${tagBrowser.scrollHeight + 24}px`;
+  }
 }
 
 // Render removable active filter chips in the header bar
