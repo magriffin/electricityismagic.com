@@ -1,8 +1,10 @@
 let currentPlaylist = [...archiveData]; // Active list of images in grid & carousel
 let currentIndex = 0;
-let activeTag = null;
+const activeTags = new Set(); // Multi-tag selection (AND logic across selected tags)
+let isBrowserOpen = false;
 
 // DOM Elements
+const toggleBrowserBtn = document.getElementById('toggle-browser-btn');
 const tagBrowser = document.getElementById('tag-browser');
 const galleryGrid = document.getElementById('gallery-grid');
 const viewerOverlay = document.getElementById('viewer-overlay');
@@ -11,14 +13,14 @@ const viewerTitle = document.getElementById('viewer-title');
 const viewerTags = document.getElementById('viewer-tags');
 const downloadLink = document.getElementById('download-link');
 const activeFilterBar = document.getElementById('active-filter-bar');
-const currentTagLabel = document.getElementById('current-tag-label');
+const activeFilterTags = document.getElementById('active-filter-tags');
 
 // Helper: Combine all tag categories into one flat array
 function getAllTags(item) {
   return [
-    ...(item.tags.people || []),
-    ...(item.tags.places || []),
-    ...(item.tags.activities || [])
+    ...(item.tags?.people || []),
+    ...(item.tags?.places || []),
+    ...(item.tags?.activities || [])
   ];
 }
 
@@ -31,7 +33,33 @@ function getUniqueCategoryTags(category) {
   return Array.from(set).sort((a, b) => a.localeCompare(b));
 }
 
-// 0. Render Subtle Homepage Tag Browser
+// Open or close the People, Places & Activities panel with top-left outward/downward motion
+function setBrowserOpen(open) {
+  isBrowserOpen = open;
+  toggleBrowserBtn.setAttribute('aria-expanded', String(open));
+
+  if (open) {
+    tagBrowser.hidden = false;
+    requestAnimationFrame(() => {
+      if (isBrowserOpen) {
+        tagBrowser.classList.add('is-open');
+      }
+    });
+  } else {
+    tagBrowser.classList.remove('is-open');
+    tagBrowser.addEventListener(
+      'transitionend',
+      () => {
+        if (!isBrowserOpen) {
+          tagBrowser.hidden = true;
+        }
+      },
+      { once: true }
+    );
+  }
+}
+
+// 0. Render Collapsible Tag Browser
 function renderTagBrowser() {
   tagBrowser.innerHTML = '';
 
@@ -56,14 +84,11 @@ function renderTagBrowser() {
     tags.forEach(tag => {
       const btn = document.createElement('button');
       btn.type = 'button';
-      btn.className = 'tag-pill' + (activeTag === tag ? ' active' : '');
+      btn.className = 'tag-pill' + (activeTags.has(tag) ? ' active' : '');
       btn.textContent = tag;
+      btn.setAttribute('aria-pressed', String(activeTags.has(tag)));
       btn.addEventListener('click', () => {
-        if (activeTag === tag) {
-          resetHome();
-        } else {
-          filterByTag(tag, { openViewerImmediately: false });
-        }
+        toggleTag(tag, { openViewerImmediately: false });
       });
       row.appendChild(btn);
     });
@@ -72,9 +97,47 @@ function renderTagBrowser() {
   });
 }
 
+// Render removable active filter chips in the header bar
+function renderActiveFilterBar() {
+  if (activeTags.size === 0) {
+    activeFilterBar.classList.add('hidden');
+    activeFilterTags.innerHTML = '';
+    return;
+  }
+
+  activeFilterBar.classList.remove('hidden');
+  activeFilterTags.innerHTML = '';
+
+  const prefix = document.createElement('span');
+  prefix.className = 'active-filter-label';
+  prefix.textContent = activeTags.size > 1 ? 'Matching all tags:' : 'Viewing tag:';
+  activeFilterTags.appendChild(prefix);
+
+  activeTags.forEach(tag => {
+    const chip = document.createElement('button');
+    chip.type = 'button';
+    chip.className = 'active-chip';
+    chip.title = `Remove "${tag}" filter`;
+    chip.innerHTML = `<span>${tag}</span><span aria-hidden="true">&times;</span>`;
+    chip.addEventListener('click', () => {
+      toggleTag(tag, { openViewerImmediately: !viewerOverlay.classList.contains('hidden') });
+    });
+    activeFilterTags.appendChild(chip);
+  });
+}
+
 // 1. Render the Thumbnail Grid
 function renderGrid(items) {
   galleryGrid.innerHTML = '';
+
+  if (items.length === 0) {
+    const empty = document.createElement('div');
+    empty.className = 'empty-state';
+    empty.textContent = 'No photos match all of the selected tags together.';
+    galleryGrid.appendChild(empty);
+    return;
+  }
+
   items.forEach((item, index) => {
     const card = document.createElement('div');
     card.className = 'thumb-card';
@@ -92,6 +155,7 @@ function renderGrid(items) {
 
 // 2. Open Fullscreen Viewer at a specific index
 function openViewer(index) {
+  if (currentPlaylist.length === 0) return;
   currentIndex = index;
   updateViewerContent();
   viewerOverlay.classList.remove('hidden');
@@ -103,6 +167,15 @@ function closeViewer() {
 
 // 3. Update the image, tags, and download link in the carousel
 function updateViewerContent() {
+  if (currentPlaylist.length === 0) {
+    closeViewer();
+    return;
+  }
+
+  if (currentIndex >= currentPlaylist.length) {
+    currentIndex = 0;
+  }
+
   const item = currentPlaylist[currentIndex];
   viewerImage.src = item.web;
   viewerTitle.textContent = `${item.title} ${item.date ? `(${item.date})` : ''} — ${currentIndex + 1} of ${currentPlaylist.length}`;
@@ -114,51 +187,79 @@ function updateViewerContent() {
   allTags.forEach(tag => {
     const pill = document.createElement('button');
     pill.type = 'button';
-    pill.className = 'tag-pill' + (activeTag === tag ? ' active' : '');
+    pill.className = 'tag-pill' + (activeTags.has(tag) ? ' active' : '');
     pill.textContent = tag;
-    pill.addEventListener('click', () => filterByTag(tag, { openViewerImmediately: true }));
+    pill.setAttribute('aria-pressed', String(activeTags.has(tag)));
+    pill.addEventListener('click', () => {
+      toggleTag(tag, { openViewerImmediately: true, ensureBrowserOpen: true });
+    });
     viewerTags.appendChild(pill);
   });
 }
 
-// 4. Filter by Tag & Update Grid / Carousel
-function filterByTag(tag, { openViewerImmediately = false } = {}) {
-  activeTag = tag;
-  currentPlaylist = archiveData.filter(item => getAllTags(item).includes(tag));
-  currentIndex = 0;
+// 4. Toggle a Tag in Multi-Select & Update Grid / Carousel
+function toggleTag(tag, { openViewerImmediately = false, ensureBrowserOpen = false } = {}) {
+  if (activeTags.has(tag)) {
+    activeTags.delete(tag);
+  } else {
+    activeTags.add(tag);
+  }
 
-  currentTagLabel.textContent = tag;
-  activeFilterBar.classList.remove('hidden');
+  if (ensureBrowserOpen && !isBrowserOpen) {
+    setBrowserOpen(true);
+  }
+
+  applyActiveTagFilters({ openViewerImmediately });
+}
+
+function applyActiveTagFilters({ openViewerImmediately = false } = {}) {
+  if (activeTags.size === 0) {
+    currentPlaylist = [...archiveData];
+  } else {
+    const selectedList = Array.from(activeTags);
+    currentPlaylist = archiveData.filter(item => {
+      const itemTags = getAllTags(item);
+      return selectedList.every(tag => itemTags.includes(tag));
+    });
+  }
+
+  currentIndex = 0;
+  renderActiveFilterBar();
   renderTagBrowser();
   renderGrid(currentPlaylist);
 
-  if (openViewerImmediately && currentPlaylist.length > 0) {
+  if (openViewerImmediately) {
     updateViewerContent();
   }
 }
 
 // 5. Reset back to full homepage gallery
 function resetHome() {
-  activeTag = null;
+  activeTags.clear();
   currentPlaylist = [...archiveData];
-  activeFilterBar.classList.add('hidden');
   closeViewer();
+  renderActiveFilterBar();
   renderTagBrowser();
   renderGrid(currentPlaylist);
 }
 
 // Carousel Navigation (Wraps around at ends)
 function showNext() {
+  if (currentPlaylist.length === 0) return;
   currentIndex = (currentIndex + 1) % currentPlaylist.length;
   updateViewerContent();
 }
 
 function showPrev() {
+  if (currentPlaylist.length === 0) return;
   currentIndex = (currentIndex - 1 + currentPlaylist.length) % currentPlaylist.length;
   updateViewerContent();
 }
 
 // Event Listeners
+toggleBrowserBtn.addEventListener('click', () => {
+  setBrowserOpen(!isBrowserOpen);
+});
 document.getElementById('nav-right').addEventListener('click', showNext);
 document.getElementById('nav-left').addEventListener('click', showPrev);
 document.getElementById('close-viewer').addEventListener('click', closeViewer);
