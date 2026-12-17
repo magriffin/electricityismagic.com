@@ -29,6 +29,8 @@ header {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.25rem;
   position: sticky;
   top: 0;
   z-index: 10;
@@ -48,8 +50,41 @@ header h1:hover {
 #active-filter-bar {
   display: flex;
   align-items: center;
-  gap: 1rem;
+  flex-wrap: wrap;
+  gap: 0.6rem 0.9rem;
   font-size: 0.9rem;
+}
+
+.active-filter-tags {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.active-filter-label {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  margin-right: 0.15rem;
+}
+
+.active-chip {
+  background: var(--text-dark);
+  color: var(--surface-white);
+  border: 1px solid var(--text-dark);
+  padding: 0.22rem 0.6rem;
+  border-radius: 99px;
+  font-size: 0.78rem;
+  text-transform: capitalize;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  transition: opacity 0.15s ease;
+}
+
+.active-chip:hover {
+  opacity: 0.82;
 }
 
 #clear-filter-btn {
@@ -59,15 +94,107 @@ header h1:hover {
   border-radius: 4px;
   cursor: pointer;
   color: var(--text-dark);
+  font-size: 0.85rem;
 }
 
-/* Responsive Thumbnail Grid (~5 across on standard desktop) */
+#clear-filter-btn:hover {
+  background: var(--accent-tag-hover);
+}
+
+/* Main Content & Collapsible Tag Browser */
 main {
   padding: 2rem 2.5rem;
   max-width: 1600px;
   margin: 0 auto;
 }
 
+.browser-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.85rem;
+}
+
+.browser-toggle-btn {
+  background-color: var(--surface-white);
+  color: var(--text-dark);
+  border: 1px solid var(--border-warm);
+  border-radius: 4px;
+  padding: 0.5rem 0.9rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.browser-toggle-btn:hover {
+  background-color: var(--accent-tag);
+}
+
+.toggle-chevron {
+  display: inline-block;
+  font-size: 0.75rem;
+  line-height: 1;
+  transform: rotate(-90deg);
+  transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.browser-toggle-btn[aria-expanded="true"] .toggle-chevron {
+  transform: rotate(0deg);
+}
+
+/* Expands outward and downward from top-left corner */
+.tag-browser {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  margin-bottom: 1.75rem;
+  padding: 0.9rem 1.1rem;
+  background-color: var(--surface-white);
+  border: 1px solid var(--border-warm);
+  border-radius: 4px;
+  transform-origin: top left;
+  opacity: 0;
+  transform: scale(0.93, 0.84);
+  transition:
+    transform 240ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 180ms ease;
+  will-change: transform, opacity;
+}
+
+.tag-browser.is-open {
+  opacity: 1;
+  transform: scale(1, 1);
+}
+
+.tag-group {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.tag-group-label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+  min-width: 5.5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .toggle-chevron,
+  .tag-browser,
+  .tag-browser.is-open {
+    transition: none;
+    transform: none;
+  }
+}
+
+/* Responsive Thumbnail Grid (~5 across on standard desktop) */
 .grid-container {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
@@ -102,6 +229,16 @@ main {
   color: var(--text-muted);
   display: flex;
   justify-content: space-between;
+}
+
+.empty-state {
+  grid-column: 1 / -1;
+  background: var(--surface-white);
+  border: 1px solid var(--border-warm);
+  border-radius: 4px;
+  padding: 2rem;
+  text-align: center;
+  color: var(--text-muted);
 }
 
 /* Lightbox / Carousel Overlay */
@@ -224,6 +361,12 @@ main {
   background: var(--accent-tag-hover);
 }
 
+.tag-pill.active {
+  background-color: var(--text-dark);
+  color: var(--surface-white);
+  border-color: var(--text-dark);
+}
+
 .download-btn {
   background: var(--text-dark);
   color: var(--surface-white);
@@ -236,37 +379,4 @@ main {
 
 .download-btn:hover {
   opacity: 0.85;
-}
-
-/* Subtle Homepage Tag Browser */
-.tag-browser {
-  display: flex;
-  flex-direction: column;
-  gap: 0.65rem;
-  margin-bottom: 1.75rem;
-  padding: 0.9rem 1.1rem;
-  background-color: var(--surface-white);
-  border: 1px solid var(--border-warm);
-  border-radius: 4px;
-}
-
-.tag-group {
-  display: flex;
-  align-items: baseline;
-  flex-wrap: wrap;
-  gap: 0.45rem;
-}
-
-.tag-group-label {
-  font-size: 0.75rem;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  color: var(--text-muted);
-  min-width: 5.5rem;
-}
-
-.tag-pill.active {
-  background-color: var(--text-dark);
-  color: var(--surface-white);
-  border-color: var(--text-dark);
 }
