@@ -12,21 +12,34 @@
   <header>
     <h1 id="home-btn">The Watt Family Archive</h1>
     <div id="active-filter-bar" class="hidden">
-      <span>Viewing tag: <strong id="current-tag-label"></strong></span>
-      <button id="clear-filter-btn">Back to All Photos</button>
+      <div id="active-filter-tags" class="active-filter-tags" aria-live="polite"></div>
+      <button type="button" id="clear-filter-btn">Back to All Photos</button>
     </div>
   </header>
 
   <!-- Main Thumbnail Grid -->
   <main>
-    <nav id="tag-browser" aria-label="Browse by tag" class="tag-browser"></nav>
+    <div class="browser-controls">
+      <button
+        type="button"
+        id="toggle-browser-btn"
+        class="browser-toggle-btn"
+        aria-expanded="false"
+        aria-controls="tag-browser"
+      >
+        <span class="toggle-chevron" aria-hidden="true">&#9662;</span>
+        <span>People, Places &amp; Activities</span>
+      </button>
+    </div>
+
+    <nav id="tag-browser" aria-label="Browse by tag" class="tag-browser" hidden></nav>
     <div id="gallery-grid" class="grid-container"></div>
   </main>
 
   <!-- Fullscreen Lightbox / Carousel View -->
   <div id="viewer-overlay" class="hidden">
-    <button id="close-viewer" title="Close (Esc)">&times;</button>
-    
+    <button type="button" id="close-viewer" title="Close (Esc)">&times;</button>
+
     <div class="viewer-stage">
       <!-- Invisible click zones + visible arrows -->
       <div id="nav-left" class="nav-zone left"><span>&#10094;</span></div>
