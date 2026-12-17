@@ -1938,14 +1938,14 @@ const archiveData = [
   },
   {
     id: 151,
-    title: "",
-    date: "",
+    title: "Cuddles",
+    date: "1960",
     thumb: "images/thumbs/wattScan-110207-0151.jpg",
     web: "images/web/wattScan-110207-0151.jpg",
     full: "images/web/wattScan-110207-0151.jpg",
     tags: {
-      people: [],
-      places: [],
+      people: ["susan", "alan"],
+      places: ["south porcupine"],
       activities: []
     }
   },
