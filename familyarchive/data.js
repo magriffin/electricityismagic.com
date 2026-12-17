@@ -1,7 +1,7 @@
 const archiveData = [
   {
     id: 1,
-    title: "Clowning Around",
+    title: "Clowns",
     date: "1963",
     thumb: "images/thumbs/wattScan-110207-0001.jpg",
     web: "images/web/wattScan-110207-0001.jpg",
