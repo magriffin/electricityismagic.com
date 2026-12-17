@@ -2049,8 +2049,8 @@ const archiveData = [
     full: "images/web/wattScan-110207-0159.jpg",
     tags: {
       people: ["susan"],
-      places: ["south porcupine"],
-      activities: []
+      places: ["kirkland lake"],
+      activities: ["wedding"]
     }
   },
   {
@@ -2062,229 +2062,229 @@ const archiveData = [
     full: "images/web/wattScan-110207-0160.jpg",
     tags: {
       people: ["susan"],
-      places: ["south porcupine"],
-      activities: ["portrait"]
+      places: ["kirkland lake"],
+      activities: ["wedding"]
     }
   },
   {
     id: 161,
-    title: "",
-    date: "",
+    title: "Wedding Party",
+    date: "1967",
     thumb: "images/thumbs/wattScan-110207-0161.jpg",
     web: "images/web/wattScan-110207-0161.jpg",
     full: "images/web/wattScan-110207-0161.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["susan"],
+      places: ["kirkland lake"],
+      activities: ["wedding"]
     }
   },
   {
     id: 162,
-    title: "",
-    date: "",
+    title: "Bob and Doreen",
+    date: "1966",
     thumb: "images/thumbs/wattScan-110207-0162.jpg",
     web: "images/web/wattScan-110207-0162.jpg",
     full: "images/web/wattScan-110207-0162.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["susan", "doreen", "bob"],
+      places: ["kirkland lake"],
+      activities: ["wedding"]
     }
   },
   {
     id: 163,
-    title: "",
-    date: "",
+    title: "Doreen's Wedding",
+    date: "1966",
     thumb: "images/thumbs/wattScan-110207-0163.jpg",
     web: "images/web/wattScan-110207-0163.jpg",
     full: "images/web/wattScan-110207-0163.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["susan", "nanny", "doreen"],
+      places: ["kirkland lake"],
+      activities: ["wedding"]
     }
   },
   {
     id: 164,
-    title: "",
-    date: "",
+    title: "New Baby Alan",
+    date: "1960",
     thumb: "images/thumbs/wattScan-110207-0164.jpg",
     web: "images/web/wattScan-110207-0164.jpg",
     full: "images/web/wattScan-110207-0164.jpg",
     tags: {
-      people: [],
-      places: [],
+      people: ["alan", "doreen", "ada"],
+      places: ["kirkland lake"],
       activities: []
     }
   },
   {
     id: 165,
-    title: "",
-    date: "",
+    title: "Rob at Christmas",
+    date: "1963",
     thumb: "images/thumbs/wattScan-110207-0165.jpg",
     web: "images/web/wattScan-110207-0165.jpg",
     full: "images/web/wattScan-110207-0165.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["rob"],
+      places: ["south porcupine"],
+      activities: ["christmas"]
     }
   },
   {
     id: 166,
-    title: "",
-    date: "",
+    title: "Quick Nap",
+    date: "1960",
     thumb: "images/thumbs/wattScan-110207-0166.jpg",
     web: "images/web/wattScan-110207-0166.jpg",
     full: "images/web/wattScan-110207-0166.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["ian"],
+      places: ["south porcupine"],
+      activities: ["christmas"]
     }
   },
   {
     id: 167,
-    title: "",
-    date: "",
+    title: "Cousins",
+    date: "1960",
     thumb: "images/thumbs/wattScan-110207-0167.jpg",
     web: "images/web/wattScan-110207-0167.jpg",
     full: "images/web/wattScan-110207-0167.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["susan", "doreen"],
+      places: ["south porcupine"],
+      activities: ["christmas"]
     }
   },
   {
     id: 168,
-    title: "",
-    date: "",
+    title: "Winter Wonderland",
+    date: "1960",
     thumb: "images/thumbs/wattScan-110207-0168.jpg",
     web: "images/web/wattScan-110207-0168.jpg",
     full: "images/web/wattScan-110207-0168.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["susan"],
+      places: ["south porcupine"],
+      activities: ["toboganning"]
     }
   },
   {
     id: 169,
-    title: "",
-    date: "",
+    title: "Frowning Alan",
+    date: "1961",
     thumb: "images/thumbs/wattScan-110207-0169.jpg",
     web: "images/web/wattScan-110207-0169.jpg",
     full: "images/web/wattScan-110207-0169.jpg",
     tags: {
-      people: [],
-      places: [],
+      people: ["susan", "alan"],
+      places: ["south porcupine"],
       activities: []
     }
   },
   {
     id: 170,
-    title: "",
-    date: "",
+    title: "Dressed up on the Stairs",
+    date: "1962",
     thumb: "images/thumbs/wattScan-110207-0170.jpg",
     web: "images/web/wattScan-110207-0170.jpg",
     full: "images/web/wattScan-110207-0170.jpg",
     tags: {
-      people: [],
-      places: [],
+      people: ["irene", "susan", "alan", "nanny", "rob", "doreen"],
+      places: ["kirkland lake"],
       activities: []
     }
   },
   {
     id: 171,
-    title: "",
-    date: "",
+    title: "Bon Voyage",
+    date: "1965",
     thumb: "images/thumbs/wattScan-110207-0171.jpg",
     web: "images/web/wattScan-110207-0171.jpg",
     full: "images/web/wattScan-110207-0171.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["ian", "irene"],
+      places: ["scotland"],
+      activities: ["vacation"]
     }
   },
   {
     id: 172,
-    title: "",
-    date: "",
+    title: "Everyone in Front of the Tree",
+    date: "1963",
     thumb: "images/thumbs/wattScan-110207-0172.jpg",
     web: "images/web/wattScan-110207-0172.jpg",
     full: "images/web/wattScan-110207-0172.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["susan", "alan", "rob", "doreen"],
+      places: ["south porcupine"],
+      activities: ["christmas"]
     }
   },
   {
     id: 173,
-    title: "",
-    date: "",
+    title: "A Great Gift",
+    date: "1975",
     thumb: "images/thumbs/wattScan-110207-0173.jpg",
     web: "images/web/wattScan-110207-0173.jpg",
     full: "images/web/wattScan-110207-0173.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["ken"],
+      places: ["kitchener"],
+      activities: ["christmas", "biking"]
     }
   },
   {
     id: 174,
-    title: "",
-    date: "",
+    title: "Castles",
+    date: "1975",
     thumb: "images/thumbs/wattScan-110207-0174.jpg",
     web: "images/web/wattScan-110207-0174.jpg",
     full: "images/web/wattScan-110207-0174.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["irene", "ken"],
+      places: ["scotland"],
+      activities: ["vacation"]
     }
   },
   {
     id: 175,
-    title: "",
-    date: "",
+    title: "Rite of Passage",
+    date: "1975",
     thumb: "images/thumbs/wattScan-110207-0175.jpg",
     web: "images/web/wattScan-110207-0175.jpg",
     full: "images/web/wattScan-110207-0175.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["ian", "ken"],
+      places: ["ferry"],
+      activities: ["vacation"]
     }
   },
   {
     id: 176,
-    title: "",
-    date: "",
+    title: "Mattawa",
+    date: "1958",
     thumb: "images/thumbs/wattScan-110207-0176.jpg",
     web: "images/web/wattScan-110207-0176.jpg",
     full: "images/web/wattScan-110207-0176.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["ian"],
+      places: ["mattawa"],
+      activities: ["road trip"]
     }
   },
   {
     id: 177,
-    title: "",
-    date: "",
+    title: "Beach Bum",
+    date: "1965",
     thumb: "images/thumbs/wattScan-110207-0177.jpg",
     web: "images/web/wattScan-110207-0177.jpg",
     full: "images/web/wattScan-110207-0177.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["ian"],
+      places: ["beach"],
+      activities: ["swimming"]
     }
   },
   {
