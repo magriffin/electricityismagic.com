@@ -1301,118 +1301,118 @@ const archiveData = [
   },
   {
     id: 102,
-    title: "",
-    date: "",
+    title: "Newborn",
+    date: "1960",
     thumb: "images/thumbs/wattScan-110207-0102.jpg",
     web: "images/web/wattScan-110207-0102.jpg",
     full: "images/web/wattScan-110207-0102.jpg",
     tags: {
-      people: [],
-      places: [],
+      people: ["alan"],
+      places: ["south porcupine"],
       activities: []
     }
   },
   {
     id: 103,
-    title: "",
-    date: "",
+    title: "Dried Off",
+    date: "1960",
     thumb: "images/thumbs/wattScan-110207-0103.jpg",
     web: "images/web/wattScan-110207-0103.jpg",
     full: "images/web/wattScan-110207-0103.jpg",
     tags: {
-      people: [],
-      places: [],
+      people: ["alan"],
+      places: ["south porcupine"],
       activities: []
     }
   },
   {
     id: 104,
-    title: "",
-    date: "",
+    title: "Jolly Jumper",
+    date: "1960",
     thumb: "images/thumbs/wattScan-110207-0104.jpg",
     web: "images/web/wattScan-110207-0104.jpg",
     full: "images/web/wattScan-110207-0104.jpg",
     tags: {
-      people: [],
-      places: [],
+      people: ["alan"],
+      places: ["south porcupine"],
       activities: []
     }
   },
   {
     id: 105,
-    title: "",
-    date: "",
+    title: "Changing the Channel",
+    date: "1961",
     thumb: "images/thumbs/wattScan-110207-0105.jpg",
     web: "images/web/wattScan-110207-0105.jpg",
     full: "images/web/wattScan-110207-0105.jpg",
     tags: {
-      people: [],
-      places: [],
+      people: ["alan"],
+      places: ["south porcupine"],
       activities: []
     }
   },
   {
     id: 106,
-    title: "",
-    date: "",
+    title: "Alan in the Garden",
+    date: "1962",
     thumb: "images/thumbs/wattScan-110207-0106.jpg",
     web: "images/web/wattScan-110207-0106.jpg",
     full: "images/web/wattScan-110207-0106.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["alan"],
+      places: ["south porcupine"],
+      activities: ["portrait"]
     }
   },
   {
     id: 107,
-    title: "",
-    date: "",
+    title: "By the Pool",
+    date: "1962",
     thumb: "images/thumbs/wattScan-110207-0107.jpg",
     web: "images/web/wattScan-110207-0107.jpg",
     full: "images/web/wattScan-110207-0107.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["alan"],
+      places: ["south porcupine"],
+      activities: ["swimming"]
     }
   },
   {
     id: 108,
-    title: "",
-    date: "",
+    title: "Hide and Seek",
+    date: "1962",
     thumb: "images/thumbs/wattScan-110207-0108.jpg",
     web: "images/web/wattScan-110207-0108.jpg",
     full: "images/web/wattScan-110207-0108.jpg",
     tags: {
-      people: [],
-      places: [],
+      people: ["alan"],
+      places: ["south porcupine"],
       activities: []
     }
   },
   {
     id: 109,
-    title: "",
-    date: "",
+    title: "Going for a Drive",
+    date: "1962",
     thumb: "images/thumbs/wattScan-110207-0109.jpg",
     web: "images/web/wattScan-110207-0109.jpg",
     full: "images/web/wattScan-110207-0109.jpg",
     tags: {
-      people: [],
-      places: [],
-      activities: []
+      people: ["alan"],
+      places: ["south porcupine"],
+      activities: ["portrait"]
     }
   },
   {
     id: 110,
-    title: "",
-    date: "",
+    title: "Reading a Book",
+    date: "1961",
     thumb: "images/thumbs/wattScan-110207-0110.jpg",
     web: "images/web/wattScan-110207-0110.jpg",
     full: "images/web/wattScan-110207-0110.jpg",
     tags: {
-      people: [],
-      places: [],
+      people: ["alan"],
+      places: ["south porcupine"],
       activities: []
     }
   },
