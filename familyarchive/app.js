@@ -33,7 +33,7 @@ function getUniqueCategoryTags(category) {
   return Array.from(set).sort((a, b) => a.localeCompare(b));
 }
 
-// Open or close the People, Places & Activities panel with top-left outward/downward motion
+// Open or close the header tag drawer with top-left outward/downward motion
 function setBrowserOpen(open) {
   isBrowserOpen = open;
   toggleBrowserBtn.setAttribute('aria-expanded', String(open));
@@ -59,7 +59,7 @@ function setBrowserOpen(open) {
   }
 }
 
-// 0. Render Collapsible Tag Browser
+// 0. Render Collapsible Tag Browser inside Header
 function renderTagBrowser() {
   tagBrowser.innerHTML = '';
 
