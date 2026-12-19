@@ -416,6 +416,19 @@ const archiveData = [
     }
   },
   {
+    id: 179,
+    title: "Parliament Hill",
+    date: "1961",
+    thumb: "images/thumbs/wattScan-110207-0179.jpg",
+    web: "images/web/wattScan-110207-0179.jpg",
+    full: "images/web/wattScan-110207-0179.jpg",
+    tags: { 
+      people: ["irene", "susan", "nanny"],
+      places: ["ottawa"],
+      activities: ["vacation"]
+    }
+  },
+  {
     id: 11,
     title: "Jumper",
     date: "1961",
@@ -582,19 +595,6 @@ const archiveData = [
       people: ["susan", "alan"],
       places: ["south porcupine"],
       activities: []
-    }
-  },
-  {
-    id: 179,
-    title: "Parliament Hill",
-    date: "1961",
-    thumb: "images/thumbs/wattScan-110207-0179.jpg",
-    web: "images/web/wattScan-110207-0179.jpg",
-    full: "images/web/wattScan-110207-0179.jpg",
-    tags: { 
-      people: ["irene", "susan", "nanny"],
-      places: ["ottawa"],
-      activities: ["vacation"]
     }
   },
   {
