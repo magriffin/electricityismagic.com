@@ -664,7 +664,7 @@ const archiveData = [
   },
   {
     id: 109,
-    title: "Going for a Drive",
+    title: "Going for a Drive I",
     date: "1962",
     thumb: "images/thumbs/wattScan-110207-0109.jpg",
     web: "images/web/wattScan-110207-0109.jpg",
@@ -673,6 +673,19 @@ const archiveData = [
       people: ["alan"],
       places: ["south porcupine"],
       activities: ["portrait"]
+    }
+  },
+  {
+    id: 147,
+    title: "Going for a Drive II",
+    date: "1962",
+    thumb: "images/thumbs/wattScan-110207-0147.jpg",
+    web: "images/web/wattScan-110207-0147.jpg",
+    full: "images/web/wattScan-110207-0147.jpg",
+    tags: { 
+      people: ["alan"],
+      places: ["south porcupine"],
+      activities: []
     }
   },
   {
@@ -864,19 +877,6 @@ const archiveData = [
     thumb: "images/thumbs/wattScan-110207-0146.jpg",
     web: "images/web/wattScan-110207-0146.jpg",
     full: "images/web/wattScan-110207-0146.jpg",
-    tags: { 
-      people: ["alan"],
-      places: ["south porcupine"],
-      activities: []
-    }
-  },
-  {
-    id: 147,
-    title: "Going for a Drive",
-    date: "1963",
-    thumb: "images/thumbs/wattScan-110207-0147.jpg",
-    web: "images/web/wattScan-110207-0147.jpg",
-    full: "images/web/wattScan-110207-0147.jpg",
     tags: { 
       people: ["alan"],
       places: ["south porcupine"],
