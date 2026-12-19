@@ -416,6 +416,19 @@ const archiveData = [
     }
   },
   {
+    id: 22,
+    title: "In the Garden with Nanny",
+    date: "1961",
+    thumb: "images/thumbs/wattScan-110207-0022.jpg",
+    web: "images/web/wattScan-110207-0022.jpg",
+    full: "images/web/wattScan-110207-0022.jpg",
+    tags: { 
+      people: ["susan", "nanny"],
+      places: ["south porcupine"],
+      activities: []
+    }
+  },
+  {
     id: 179,
     title: "Parliament Hill",
     date: "1961",
@@ -476,19 +489,6 @@ const archiveData = [
     full: "images/web/wattScan-110207-0021.jpg",
     tags: { 
       people: ["alan", "irene"],
-      places: ["south porcupine"],
-      activities: []
-    }
-  },
-  {
-    id: 22,
-    title: "In the Garden with Nanny",
-    date: "1961",
-    thumb: "images/thumbs/wattScan-110207-0022.jpg",
-    web: "images/web/wattScan-110207-0022.jpg",
-    full: "images/web/wattScan-110207-0022.jpg",
-    tags: { 
-      people: ["susan", "nanny"],
       places: ["south porcupine"],
       activities: []
     }
