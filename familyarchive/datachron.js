@@ -377,6 +377,32 @@ const archiveData = [
     }
   },
   {
+    id: 156,
+    title: "Portrait of Irene and Alan",
+    date: "1961",
+    thumb: "images/thumbs/wattScan-110207-0156.jpg",
+    web: "images/web/wattScan-110207-0156.jpg",
+    full: "images/web/wattScan-110207-0156.jpg",
+    tags: { 
+      people: ["irene", "alan"],
+      places: ["ottawa"],
+      activities: ["vacation"]
+    }
+  },
+  {
+    id: 178,
+    title: "Portrait of Irene and Susan",
+    date: "1961",
+    thumb: "images/thumbs/wattScan-110207-0178.jpg",
+    web: "images/web/wattScan-110207-0178.jpg",
+    full: "images/web/wattScan-110207-0178.jpg",
+    tags: { 
+      people: ["irene", "susan"],
+      places: ["ottawa"],
+      activities: ["vacation", "portrait"]
+    }
+  },
+  {
     id: 3,
     title: "In the Garden",
     date: "1961",
@@ -546,19 +572,6 @@ const archiveData = [
     }
   },
   {
-    id: 156,
-    title: "Irene and Alan",
-    date: "1961",
-    thumb: "images/thumbs/wattScan-110207-0156.jpg",
-    web: "images/web/wattScan-110207-0156.jpg",
-    full: "images/web/wattScan-110207-0156.jpg",
-    tags: { 
-      people: ["irene", "alan"],
-      places: ["ottawa"],
-      activities: ["vacation"]
-    }
-  },
-  {
     id: 169,
     title: "Frowning Alan",
     date: "1961",
@@ -569,19 +582,6 @@ const archiveData = [
       people: ["susan", "alan"],
       places: ["south porcupine"],
       activities: []
-    }
-  },
-  {
-    id: 178,
-    title: "Portrait of Irene and Susan",
-    date: "1961",
-    thumb: "images/thumbs/wattScan-110207-0178.jpg",
-    web: "images/web/wattScan-110207-0178.jpg",
-    full: "images/web/wattScan-110207-0178.jpg",
-    tags: { 
-      people: ["irene", "susan"],
-      places: ["ottawa"],
-      activities: ["vacation", "portrait"]
     }
   },
   {
