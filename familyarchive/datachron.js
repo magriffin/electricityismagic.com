@@ -1001,6 +1001,19 @@ const archiveData = [
     }
   },
   {
+    id: 78,
+    title: "Witch",
+    date: "1964",
+    thumb: "images/thumbs/wattScan-110207-0078.jpg",
+    web: "images/web/wattScan-110207-0078.jpg",
+    full: "images/web/wattScan-110207-0078.jpg",
+    tags: { 
+      people: ["susan"],
+      places: ["south porcupine"],
+      activities: ["halloween"]
+    }
+  },
+  {
     id: 9,
     title: "Trimming the Tree",
     date: "1964",
@@ -1063,19 +1076,6 @@ const archiveData = [
       people: ["susan"],
       places: ["south porcupine"],
       activities: []
-    }
-  },
-  {
-    id: 78,
-    title: "Witch",
-    date: "1964",
-    thumb: "images/thumbs/wattScan-110207-0078.jpg",
-    web: "images/web/wattScan-110207-0078.jpg",
-    full: "images/web/wattScan-110207-0078.jpg",
-    tags: { 
-      people: ["susan"],
-      places: ["south porcupine"],
-      activities: ["halloween"]
     }
   },
   {
@@ -1261,15 +1261,28 @@ const archiveData = [
     }
   },
   {
-    id: 40,
-    title: "Susan in the Highlands",
+    id: 122,
+    title: "Portrait of Alan",
     date: "1965",
-    thumb: "images/thumbs/wattScan-110207-0040.jpg",
-    web: "images/web/wattScan-110207-0040.jpg",
-    full: "images/web/wattScan-110207-0040.jpg",
+    thumb: "images/thumbs/wattScan-110207-0122.jpg",
+    web: "images/web/wattScan-110207-0122.jpg",
+    full: "images/web/wattScan-110207-0122.jpg",
     tags: { 
-      people: ["susan"],
-      places: ["scotland"],
+      people: ["alan"],
+      places: ["south porcupine"],
+      activities: ["portrait"]
+    }
+  },
+  {
+    id: 120,
+    title: "Train Ride",
+    date: "1965",
+    thumb: "images/thumbs/wattScan-110207-0120.jpg",
+    web: "images/web/wattScan-110207-0120.jpg",
+    full: "images/web/wattScan-110207-0120.jpg",
+    tags: { 
+      people: ["alan"],
+      places: [],
       activities: ["vacation"]
     }
   },
@@ -1287,6 +1300,32 @@ const archiveData = [
     }
   },
   {
+    id: 133,
+    title: "Montreal",
+    date: "1965",
+    thumb: "images/thumbs/wattScan-110207-0133.jpg",
+    web: "images/web/wattScan-110207-0133.jpg",
+    full: "images/web/wattScan-110207-0133.jpg",
+    tags: { 
+      people: ["irene", "susan", "alan"],
+      places: ["montreal", "ferry"],
+      activities: ["vacation"]
+    }
+  },
+  {
+    id: 140,
+    title: "Departure",
+    date: "1965",
+    thumb: "images/thumbs/wattScan-110207-0140.jpg",
+    web: "images/web/wattScan-110207-0140.jpg",
+    full: "images/web/wattScan-110207-0140.jpg",
+    tags: { 
+      people: ["ian", "susan", "alan"],
+      places: ["montreal", "ferry"],
+      activities: ["vacation"]
+    }
+  },
+  {
     id: 42,
     title: "Ian and Alan on the Ferry",
     date: "1965",
@@ -1300,29 +1339,16 @@ const archiveData = [
     }
   },
   {
-    id: 120,
-    title: "Train Ride",
+    id: 40,
+    title: "Susan in the Highlands",
     date: "1965",
-    thumb: "images/thumbs/wattScan-110207-0120.jpg",
-    web: "images/web/wattScan-110207-0120.jpg",
-    full: "images/web/wattScan-110207-0120.jpg",
+    thumb: "images/thumbs/wattScan-110207-0040.jpg",
+    web: "images/web/wattScan-110207-0040.jpg",
+    full: "images/web/wattScan-110207-0040.jpg",
     tags: { 
-      people: ["alan"],
-      places: [],
+      people: ["susan"],
+      places: ["scotland"],
       activities: ["vacation"]
-    }
-  },
-  {
-    id: 122,
-    title: "Portrait of Alan",
-    date: "1965",
-    thumb: "images/thumbs/wattScan-110207-0122.jpg",
-    web: "images/web/wattScan-110207-0122.jpg",
-    full: "images/web/wattScan-110207-0122.jpg",
-    tags: { 
-      people: ["alan"],
-      places: ["south porcupine"],
-      activities: ["portrait"]
     }
   },
   {
@@ -1361,19 +1387,6 @@ const archiveData = [
     tags: { 
       people: ["irene", "susan", "alan"],
       places: ["ferry"],
-      activities: ["vacation"]
-    }
-  },
-  {
-    id: 133,
-    title: "Montreal",
-    date: "1965",
-    thumb: "images/thumbs/wattScan-110207-0133.jpg",
-    web: "images/web/wattScan-110207-0133.jpg",
-    full: "images/web/wattScan-110207-0133.jpg",
-    tags: { 
-      people: ["irene", "susan", "alan"],
-      places: ["montreal", "ferry"],
       activities: ["vacation"]
     }
   },
@@ -1440,19 +1453,6 @@ const archiveData = [
       people: ["susan", "alan"],
       places: ["scotland"],
       activities: []
-    }
-  },
-  {
-    id: 140,
-    title: "Departure",
-    date: "1965",
-    thumb: "images/thumbs/wattScan-110207-0140.jpg",
-    web: "images/web/wattScan-110207-0140.jpg",
-    full: "images/web/wattScan-110207-0140.jpg",
-    tags: { 
-      people: ["ian", "susan", "alan"],
-      places: ["montreal", "ferry"],
-      activities: ["vacation"]
     }
   },
   {
@@ -1543,7 +1543,7 @@ const archiveData = [
     tags: { 
       people: ["susan", "alan"],
       places: ["south porcupine"],
-      activities: ["minigolf"]
+      activities: ["minigolf", "sports"]
     }
   },
   {
