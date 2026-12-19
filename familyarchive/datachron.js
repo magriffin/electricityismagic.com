@@ -1153,7 +1153,7 @@ const archiveData = [
     tags: { 
       people: ["susan"],
       places: ["south porcupine"],
-      activities: ["figure skating"]
+      activities: ["figure skating", "sports"]
     }
   },
   {
@@ -1638,6 +1638,19 @@ const archiveData = [
     }
   },
   {
+    id: 70,
+    title: "Figure Skating",
+    date: "1967",
+    thumb: "images/thumbs/wattScan-110207-0070.jpg",
+    web: "images/web/wattScan-110207-0070.jpg",
+    full: "images/web/wattScan-110207-0070.jpg",
+    tags: { 
+      people: ["susan"],
+      places: ["kitchener"],
+      activities: ["figure skating", "sports"]
+    }
+  },
+  {
     id: 127,
     title: "Hunting",
     date: "1967",
@@ -1687,6 +1700,19 @@ const archiveData = [
       people: ["susan"],
       places: ["kirkland lake"],
       activities: ["wedding"]
+    }
+  },
+  {
+    id: 71,
+    title: "The Show Must Go On",
+    date: "1967",
+    thumb: "images/thumbs/wattScan-110207-0071.jpg",
+    web: "images/web/wattScan-110207-0071.jpg",
+    full: "images/web/wattScan-110207-0071.jpg",
+    tags: { 
+      people: ["susan"],
+      places: ["kitchener"],
+      activities: ["figure skating", "sports"]
     }
   },
   {
@@ -1804,32 +1830,6 @@ const archiveData = [
       people: ["ken"],
       places: ["kitchener"],
       activities: []
-    }
-  },
-  {
-    id: 70,
-    title: "Figure Skating",
-    date: "1970",
-    thumb: "images/thumbs/wattScan-110207-0070.jpg",
-    web: "images/web/wattScan-110207-0070.jpg",
-    full: "images/web/wattScan-110207-0070.jpg",
-    tags: { 
-      people: ["susan"],
-      places: ["kitchener"],
-      activities: ["figure skating"]
-    }
-  },
-  {
-    id: 71,
-    title: "The Show Must Go On",
-    date: "1970",
-    thumb: "images/thumbs/wattScan-110207-0071.jpg",
-    web: "images/web/wattScan-110207-0071.jpg",
-    full: "images/web/wattScan-110207-0071.jpg",
-    tags: { 
-      people: ["susan"],
-      places: ["kitchener"],
-      activities: ["theatre"]
     }
   },
   {
