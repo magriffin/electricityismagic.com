@@ -2,7 +2,7 @@ const archiveData = [
   {
     id: 46,
     title: "Sunday Best",
-    date: "1957",
+    date: "1958",
     thumb: "images/thumbs/wattScan-110207-0046.jpg",
     web: "images/web/wattScan-110207-0046.jpg",
     full: "images/web/wattScan-110207-0046.jpg",
@@ -15,7 +15,7 @@ const archiveData = [
   {
     id: 10,
     title: "Windy Day",
-    date: "1958",
+    date: "1959",
     thumb: "images/thumbs/wattScan-110207-0010.jpg",
     web: "images/web/wattScan-110207-0010.jpg",
     full: "images/web/wattScan-110207-0010.jpg",
@@ -28,7 +28,7 @@ const archiveData = [
   {
     id: 45,
     title: "Yard Games",
-    date: "1958",
+    date: "1959",
     thumb: "images/thumbs/wattScan-110207-0045.jpg",
     web: "images/web/wattScan-110207-0045.jpg",
     full: "images/web/wattScan-110207-0045.jpg",
@@ -41,7 +41,7 @@ const archiveData = [
   {
     id: 176,
     title: "Mattawa",
-    date: "1958",
+    date: "1959",
     thumb: "images/thumbs/wattScan-110207-0176.jpg",
     web: "images/web/wattScan-110207-0176.jpg",
     full: "images/web/wattScan-110207-0176.jpg",
@@ -845,19 +845,6 @@ const archiveData = [
     }
   },
   {
-    id: 119,
-    title: "Lil' Devil",
-    date: "1963",
-    thumb: "images/thumbs/wattScan-110207-0119.jpg",
-    web: "images/web/wattScan-110207-0119.jpg",
-    full: "images/web/wattScan-110207-0119.jpg",
-    tags: { 
-      people: ["alan"],
-      places: ["south porcupine"],
-      activities: ["halloween"]
-    }
-  },
-  {
     id: 145,
     title: "Stick em Up",
     date: "1963",
@@ -996,6 +983,19 @@ const archiveData = [
     full: "images/web/wattScan-110207-0008.jpg",
     tags: { 
       people: ["susan", "alan"],
+      places: ["south porcupine"],
+      activities: ["halloween"]
+    }
+  },
+  {
+    id: 119,
+    title: "Lil' Devil",
+    date: "1964",
+    thumb: "images/thumbs/wattScan-110207-0119.jpg",
+    web: "images/web/wattScan-110207-0119.jpg",
+    full: "images/web/wattScan-110207-0119.jpg",
+    tags: { 
+      people: ["alan"],
       places: ["south porcupine"],
       activities: ["halloween"]
     }
