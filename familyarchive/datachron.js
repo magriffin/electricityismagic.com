@@ -221,6 +221,32 @@ const archiveData = [
     }
   },
   {
+    id: 28,
+    title: "Ian in a Chair",
+    date: "1960",
+    thumb: "images/thumbs/wattScan-110207-0028.jpg",
+    web: "images/web/wattScan-110207-0028.jpg",
+    full: "images/web/wattScan-110207-0028.jpg",
+    tags: { 
+      people: ["ian"],
+      places: ["south porcupine"],
+      activities: ["portrait"]
+    }
+  },
+  {
+    id: 33,
+    title: "Ian in a Chair #2",
+    date: "1960",
+    thumb: "images/thumbs/wattScan-110207-0033.jpg",
+    web: "images/web/wattScan-110207-0033.jpg",
+    full: "images/web/wattScan-110207-0033.jpg",
+    tags: { 
+      people: ["ian"],
+      places: ["south porcupine"],
+      activities: ["portrait"]
+    }
+  },
+  {
     id: 100,
     title: "Baby in a Tub",
     date: "1960",
@@ -1898,6 +1924,19 @@ const archiveData = [
     }
   },
   {
+    id: 57,
+    title: "Bunny Costume",
+    date: "1973",
+    thumb: "images/thumbs/wattScan-110207-0057.jpg",
+    web: "images/web/wattScan-110207-0057.jpg",
+    full: "images/web/wattScan-110207-0057.jpg",
+    tags: { 
+      people: ["ken"],
+      places: ["myrtle beach"],
+      activities: ["road trip", "vacation"]
+    }
+  },
+  {
     id: 128,
     title: "Teeing Up",
     date: "1973",
@@ -1934,19 +1973,6 @@ const archiveData = [
       people: ["ken", "ian"],
       places: ["scotland"],
       activities: ["swimming"]
-    }
-  },
-  {
-    id: 57,
-    title: "Bunny Costume",
-    date: "1973",
-    thumb: "images/thumbs/wattScan-110207-0057.jpg",
-    web: "images/web/wattScan-110207-0057.jpg",
-    full: "images/web/wattScan-110207-0057.jpg",
-    tags: { 
-      people: ["ken"],
-      places: ["myrtle beach"],
-      activities: ["road trip", "vacation"]
     }
   },
   {
@@ -2272,32 +2298,6 @@ const archiveData = [
       people: ["ken"],
       places: ["kitchener"],
       activities: ["trombone", "music"]
-    }
-  },
-  {
-    id: 28,
-    title: "Ian in a Chair",
-    date: "1960",
-    thumb: "images/thumbs/wattScan-110207-0028.jpg",
-    web: "images/web/wattScan-110207-0028.jpg",
-    full: "images/web/wattScan-110207-0028.jpg",
-    tags: { 
-      people: ["ian"],
-      places: ["south porcupine"],
-      activities: ["portrait"]
-    }
-  },
-  {
-    id: 33,
-    title: "Ian in a Chair #2",
-    date: "1960",
-    thumb: "images/thumbs/wattScan-110207-0033.jpg",
-    web: "images/web/wattScan-110207-0033.jpg",
-    full: "images/web/wattScan-110207-0033.jpg",
-    tags: { 
-      people: ["ian"],
-      places: ["south porcupine"],
-      activities: ["portrait"]
     }
   },
   {
